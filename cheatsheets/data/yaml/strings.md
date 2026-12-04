@@ -227,7 +227,7 @@ Use a pipe (`|`) to interpret newlines literally.
 
 ##### Fold newlines
 
-Use an arrow (`>`) to fold newlines throughout the string, so they become spaces. 
+Use an arrow (`>`) to **fold newlines** throughout the string, so they become spaces. 
 
 To force a newline, use an empty line i.e. two newlines.
 
