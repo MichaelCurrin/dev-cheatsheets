@@ -47,7 +47,7 @@ my_string: "Hello \"world\""
 
 Single quotes works the same.
 
-### Scalar limations
+### Scalar limitations
 
 You cannot use a colon as you'll get an error.
 
@@ -77,7 +77,7 @@ Or use [Block scalars](#block-scalars) as below, so the characters all become li
 
 A newline character works differently depending quoting.
 
-Here with quotes it gets interpeted, as in other languages.
+Here with quotes it gets interpreted, as in other languages.
 
 - YAML:
     ```yaml
@@ -227,7 +227,7 @@ Use a pipe (`|`) to interpret newlines literally.
 
 ##### Fold newlines
 
-Use an arrow (`>`) to **fold newlines** throughout the string, so they become spaces. 
+Use an arrow (`>`) to **fold newlines** throughout the string, so they become spaces. This is only **within a paragraph**, so lines between paragraphs are preserved.
 
 To force a newline, use an empty line i.e. two newlines.
 
