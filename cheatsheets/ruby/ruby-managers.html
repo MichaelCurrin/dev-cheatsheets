@@ -9,12 +9,12 @@
 
     <meta property="og:site_name" content="Dev Cheatsheets" />
 
-    <title>Ruby managers | Dev Cheatsheets</title>
+    <title>Ruby version managers | Dev Cheatsheets</title>
 
-    <meta property="og:title" content="Ruby managers" />
+    <meta property="og:title" content="Ruby version managers" />
 
     <meta name="twitter:card" content="summary" />
-    <meta property="twitter:title" content="Ruby managers" />
+    <meta property="twitter:title" content="Ruby version managers" />
 <meta name="generator" content="Jekyll v4.4.1" />
 
 <meta property="og:locale" content="en_US" />
@@ -35,7 +35,7 @@
     "name":        "Dev Cheatsheets",
     "description": "A collection of code snippets and CLI guides for quick and easy reference while coding",
     "url":         "https://michaelcurrin.github.io/dev-cheatsheets/cheatsheets/ruby/ruby-managers.html",
-    "headline":    "Ruby managers",
+    "headline":    "Ruby version managers",
     "@type":       "WebSite",
     "@context":    "https://schema.org",
     "author": {
@@ -105,7 +105,7 @@
             
 
 
-            <span>Ruby managers</span>
+            <span>Ruby version managers</span>
         </h1>
 
         
@@ -145,7 +145,7 @@
 
         
             <a href="/dev-cheatsheets/cheatsheets/ruby/ruby-managers.html" class="underline">
-                Ruby managers
+                Ruby version managers
             </a>
         
      
@@ -159,22 +159,58 @@
         
             <p>Install Ruby with an environment manager.</p>
 
-<p>You might prefer to use Ruby environment managers like:</p>
+<p>Use a Ruby version manager to install and switch between Ruby versions. This is especially useful when your Linux distribution doesn’t provide the version you need.</p>
+
+<h2 id="rbenv">rbenv</h2>
 
 <ul>
-  <li><a href="https://github.com/rbenv/rbenv">rbenv</a> - see <a href="https://richstone.io/where-is-ruby-3-0-0-on-rbenv/">blog post</a></li>
-  <li><a href="https://rvm.io/">rvm</a></li>
+  <li><a href="https://github.com/rbenv/rbenv">rbenv</a></li>
 </ul>
 
-<div class="language-sh highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="nv">$ </span>rbenv <span class="nb">install </span>3.0.0
+<p>The more popular and lightweight option and is usually the simpler <strong>modern</strong> default.</p>
 
-<span class="nv">$ </span>rvm <span class="nb">install </span>3.0
-<span class="nv">$ </span>rvm use 3.0
+<p>It uses shims and plugins, with <a href="https://github.com/rbenv/ruby-build">ruby-build</a> providing Ruby installation support.</p>
+
+<p>It manages Ruby versions and gemsets, but integrates more deeply with the shell.</p>
+
+<p>For Bash, initialize rbenv in <code class="language-plaintext highlighter-rouge">~/.bashrc</code> so its shims take precedence over the system Ruby:</p>
+
+<div class="language-sh highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="nb">eval</span> <span class="s2">"</span><span class="si">$(</span>rbenv init - bash<span class="si">)</span><span class="s2">"</span>
 </code></pre></div></div>
 
-<p>I’ve never used them as I’ve never had to.</p>
+<p>Open a new shell after adding this line.</p>
 
-<p>If your Linux distro doesn’t support Ruby 3 yet, you might have to use one of the above.</p>
+<div class="language-sh highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="nv">$ </span>rbenv <span class="nb">install </span>3.4
+<span class="nv">$ </span>rbenv global 3.4
+</code></pre></div></div>
+
+<p>Use <code class="language-plaintext highlighter-rouge">rbenv global</code> to select the default Ruby version, or <code class="language-plaintext highlighter-rouge">rbenv local 3.4</code> inside a project to select it for that directory.</p>
+
+<p>If you get <code class="language-plaintext highlighter-rouge">ruby-build: definition not found</code>, update <code class="language-plaintext highlighter-rouge">ruby-build</code> and try again. On Debian or Ubuntu, <code class="language-plaintext highlighter-rouge">sudo apt update &amp;&amp; sudo apt install --only-upgrade ruby-build</code> only installs the version available from your configured repositories, which may be <strong>outdated</strong>.</p>
+
+<p>For current definitions, install <code class="language-plaintext highlighter-rouge">ruby-build</code> as an rbenv plugin:</p>
+
+<div class="language-sh highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="nv">$ </span><span class="nb">mkdir</span> <span class="nt">-p</span> <span class="s2">"</span><span class="si">$(</span>rbenv root<span class="si">)</span><span class="s2">/plugins"</span>
+<span class="nv">$ </span>git clone https://github.com/rbenv/ruby-build.git <span class="s2">"</span><span class="si">$(</span>rbenv root<span class="si">)</span><span class="s2">/plugins/ruby-build"</span>
+</code></pre></div></div>
+
+<p>If that plugin directory already exists, update it with <code class="language-plaintext highlighter-rouge">git -C "$(rbenv root)/plugins/ruby-build" pull</code>. With Homebrew, run <code class="language-plaintext highlighter-rouge">brew upgrade ruby-build</code>.</p>
+
+<p>Then run the <code class="language-plaintext highlighter-rouge">install</code> command again.</p>
+
+<h2 id="rvm">RVM</h2>
+
+<p>The <strong>older</strong>, full-featured option. It is still useful if you need its gemset or legacy workflow features.</p>
+
+<ul>
+  <li><a href="https://rvm.io/">RVM</a></li>
+</ul>
+
+<div class="language-sh highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="nv">$ </span>rvm <span class="nb">install </span>3.4
+<span class="nv">$ </span>rvm use 3.4
+</code></pre></div></div>
+
+<p><code class="language-plaintext highlighter-rouge">rvm use</code> selects the version for the current shell. Use <code class="language-plaintext highlighter-rouge">rvm use 3.4 --default</code> to make it the default for new shells.</p>
 
         
     </div>

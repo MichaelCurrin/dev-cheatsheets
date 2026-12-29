@@ -223,21 +223,21 @@ table {
   margin-bottom: 30px;
   width: 100%;
   text-align: left;
-  color: rgb(24.6666666667%, 24.6666666667%, 24.6666666667%);
+  color: #3f3f3f;
   border-collapse: collapse;
   border: 1px solid #e8e8e8;
 }
 table tr:nth-child(even) {
-  background-color: rgb(96.9803921569%, 96.9803921569%, 96.9803921569%);
+  background-color: #f7f7f7;
 }
 table th,
 table td {
   padding: 10px 15px;
 }
 table th {
-  background-color: rgb(93.9803921569%, 93.9803921569%, 93.9803921569%);
-  border: 1px solid rgb(86.9803921569%, 86.9803921569%, 86.9803921569%);
-  border-bottom-color: rgb(78.9803921569%, 78.9803921569%, 78.9803921569%);
+  background-color: #f0f0f0;
+  border: 1px solid #dedede;
+  border-bottom-color: #c9c9c9;
 }
 table td {
   border: 1px solid #e8e8e8;
@@ -247,7 +247,7 @@ table td {
  * Site header
  */
 .site-header {
-  border-top: 5px solid rgb(25.9803921569%, 25.9803921569%, 25.9803921569%);
+  border-top: 5px solid #424242;
   border-bottom: 1px solid #e8e8e8;
   min-height: 55.95px;
   position: relative;
@@ -262,7 +262,7 @@ table td {
   float: left;
 }
 .site-title, .site-title:visited {
-  color: rgb(25.9803921569%, 25.9803921569%, 25.9803921569%);
+  color: #424242;
 }
 
 .site-nav {
@@ -310,7 +310,7 @@ table td {
     text-align: center;
   }
   .site-nav .menu-icon > svg {
-    fill: rgb(25.9803921569%, 25.9803921569%, 25.9803921569%);
+    fill: #424242;
   }
   .site-nav input ~ .trigger {
     clear: both;
@@ -323,12 +323,10 @@ table td {
   .site-nav .page-link {
     display: block;
     padding: 5px 10px;
+    margin-left: 20px;
   }
   .site-nav .page-link:not(:last-child) {
     margin-right: 0;
-  }
-  .site-nav .page-link {
-    margin-left: 20px;
   }
 }
 
