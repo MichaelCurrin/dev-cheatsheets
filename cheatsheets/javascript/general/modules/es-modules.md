@@ -141,7 +141,7 @@ import { IFoo } from './foo.d';
 
 Load a CSS file so that it gets added to the page. Note you don't have to specify an object to import or how it will be used on the page.
 
-```javacript
+```javascript
 import './index.css';
 ```
 

@@ -8,7 +8,7 @@ description: Use this NPM subcommand to find and fix vulnerabilities
 
 ## Check
 
-Find packages which can be auto-upgraded, with supplied commands. And some that neeed manual changes.
+Find packages which can be auto-upgraded, with supplied commands. And some that need manual changes.
 
 ```sh
 $ npm audit

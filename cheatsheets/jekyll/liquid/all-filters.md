@@ -60,7 +60,7 @@ cheatsheet:
             help: Convert `\n` to two `br` tags
 
           - cmd: escape
-            help: Escape HTML so that tags appear as ampersand charactes that aren't evaluated
+            help: Escape HTML so that tags appear as ampersand characters that aren't evaluated
             usage: |
                 {{ "<p>Jekyll</p>" | escape }}
 
@@ -232,7 +232,7 @@ Grouped by functionality.
 
 This is a based info on the [CloudCannon Jekyll cheatsheet][]. See also [Liquid filters][] on Jekyll docs.
 
-The items here are grouped and ordered by use, rather than alpabetically.
+The items here are grouped and ordered by use, rather than alphabetically.
 
 For escaping a URI:
 

@@ -31,7 +31,7 @@ You can also check the comments in your commit message editor window if you need
 
 ## Changes to existing files
 
-Here I commit changes to `package.json` and `package-lock.json` without using `add` but preventing changes in other files getting commited.
+Here I commit changes to `package.json` and `package-lock.json` without using `add` but preventing changes in other files getting committed.
 
 ```sh
 $ git commit package*

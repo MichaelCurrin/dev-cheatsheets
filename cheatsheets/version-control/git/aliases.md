@@ -39,11 +39,11 @@ $ git log -p
 
 ## Shell
 
-Use a bang (`!`) at the start to invoke a shell comand.
+Use a bang (`!`) at the start to invoke a shell command.
 
 ### Pipe commands
 
-This lets you do ths followign:
+This lets you do this following:
 
 ```toml
 [alias]

@@ -34,7 +34,7 @@ If you get an invalid document error, you can try changing your parser as they p
 
 #### Python's parser
 
-Not as fast as LXML and not as leniant as HTML5Lib.
+Not as fast as LXML and not as lenient as HTML5Lib.
 
 No installation needed.
 

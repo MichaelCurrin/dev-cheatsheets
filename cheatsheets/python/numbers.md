@@ -20,7 +20,7 @@ This is all in Python 3.
 123
 ```
 
-Use an underscore for readibility
+Use an underscore for readability
 
 ```python
 10_000_000_000
@@ -28,7 +28,7 @@ Use an underscore for readibility
 
 ## Division
 
-Integer division always retursn a float.
+Integer division always returns a float.
 
 ```python
 >>> 2/2
@@ -40,7 +40,7 @@ Integer division always retursn a float.
 61.5
 ```
 
-Floor divison
+Floor division
 
 ```python
 >>> 123 // 2
@@ -65,7 +65,7 @@ Operators
 ```
 
 
-## Hexidecimal
+## Hexadecimal
 
 ```python
 >>> 0x101

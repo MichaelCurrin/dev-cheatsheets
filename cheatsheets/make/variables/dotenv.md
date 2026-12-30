@@ -3,7 +3,7 @@ title: Dotenv
 description: Load and variables in a dotenv file
 ---
 
-We're going to load an environment from a dotenv file and using the `source` command in the `Makefile`. Then the values in the dotenv file can be used as shell variables directly (like with `echo` or as arguments for a command) or accessed within a command on the enviroment variables.
+We're going to load an environment from a dotenv file and using the `source` command in the `Makefile`. Then the values in the dotenv file can be used as shell variables directly (like with `echo` or as arguments for a command) or accessed within a command on the environment variables.
 
 
 ## Source

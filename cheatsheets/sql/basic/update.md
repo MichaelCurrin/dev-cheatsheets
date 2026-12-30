@@ -126,7 +126,7 @@ WHERE id < 5
 
 Using `UPDATE`, `FROM` and `WHERE`. Here we update table using a search against the same table with an alias. 
 
-This works becaues using `FROM` and `WHERE` is like doing `FROM` and `INNER JOIN` - which works for both update or select.
+This works because using `FROM` and `WHERE` is like doing `FROM` and `INNER JOIN` - which works for both update or select.
 
 It doesn't matter that the `customer` name on the inside doesn't have an alias.
 
@@ -183,5 +183,5 @@ Add return values.
 UPDATE registered = FALSE
 FROM customers
 RETURNING id
--- RETURING *
+-- RETURNING *
 ```

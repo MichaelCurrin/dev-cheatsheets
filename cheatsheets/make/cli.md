@@ -77,7 +77,7 @@ You can pass multiple targets to `make`. They will be run in a _sequence_.
 $ make abc def
 ```
 
-But if you want to run them concurrently, using the jobs flag. This can be useful for independent tasks, such as some install commands, or starting multiple servers. This saves having to have two terminal tabs open and makes it easy to stop and start everything at once from one terminal with one comamnd.
+But if you want to run them concurrently, using the jobs flag. This can be useful for independent tasks, such as some install commands, or starting multiple servers. This saves having to have two terminal tabs open and makes it easy to stop and start everything at once from one terminal with one command.
 
 The output will be intervleaved from the two commands so it may look confusing.
 

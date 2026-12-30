@@ -190,7 +190,7 @@ Permissions | Description
 ---   | ---
 `444` | Read only for everyone.
 `544` | Only owner can write.
-`644` | Only owner can execute (but not wite)
+`644` | Only owner can execute (but not write)
 `766` | Writable for everyone. But only owner can execute.
 `755` | Executable for everyone. But only owner can write.
 
@@ -211,7 +211,7 @@ Remove permissions:
 $ chmod -x PATH
 ```
 
-### Protect visiblity
+### Protect visibility
 
 Prevent group from reading.
 

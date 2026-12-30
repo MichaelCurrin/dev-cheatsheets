@@ -52,7 +52,7 @@ WHERE row_num > 20
   AND row_num <= 30
 ```
 
-### Customers partioned
+### Customers partitioned
 
 Here we reset the count to 1 at each change in country.
 

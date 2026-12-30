@@ -74,7 +74,7 @@ $ X=$(false) || echo $?
 
 You could use `exit $?` above instead.
 
-But otherwise it will be lost and remaing a success.
+But otherwise it will be lost and remaining a success.
 
 ```sh
 $ echo $(false)

@@ -21,7 +21,7 @@ const numbers = [1, 2, 3]
 
 ## Add a key
 
-- Add a key to each element in the element array created with `map`, to give each element a stable indentity during add, remove, or update.
+- Add a key to each element in the element array created with `map`, to give each element a stable identity during add, remove, or update.
 - This is recommended for performance reasons.
 - Make sure the key is something **unique**, though it only has to be unique across siblings within the list, not across lists.
 - An index is the default behavior if you do not set a key.

@@ -157,7 +157,7 @@ Note that we don't enforce the type of the list items. They might be simply stri
 Use `.pop(key)`.
 
 ```python
-x = defualtdict(int)
+x = defaultdict(int)
 x['abc'] += 1
 
 x.pop('abc')

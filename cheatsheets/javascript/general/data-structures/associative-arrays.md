@@ -34,7 +34,7 @@ const x = Object()
 
 Note use of quotes for a key with a hyphen.
 
-```javasript
+```javascript
 const x = {
   foo: "abc",
   bar: 123

@@ -71,7 +71,7 @@ Or use an aliased version, if one exists on NPM registry.
 
 Install the latest versions of all packages, by recreating the lock file from scratch.
 
-This is more aggresive than using the update steps above - you'll lose locks at all levels.
+This is more aggressive than using the update steps above - you'll lose locks at all levels.
 
 Packages will still be limited by restrictions in `package.json` though, so this is relatively safe.
 
@@ -151,7 +151,7 @@ $ npm install react
 
 This will upgrade the package, but it will not upgrade it to a point where peer dependencies are broken.
 
-This will follow any existng any bounds for the package (such as `^1.0.0`).
+This will follow any existing any bounds for the package (such as `^1.0.0`).
 
 But it will still honor other packages which have a peer dependency on certain versions of this package. In one case, I actually ended up downgrading from Vue 3 to Vue 2 instead of getting the latest Vue 3, because of another dependency needing Vue 2.
 

@@ -74,7 +74,7 @@ Note that any if there are _other_ characters on the ends, including whitespace,
 'abc-def- '
 ```
 
-See below for handling tht.
+See below for handling The.
 
 
 ## Remove multiple characters

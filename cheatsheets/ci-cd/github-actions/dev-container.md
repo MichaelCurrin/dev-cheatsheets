@@ -4,7 +4,7 @@ Based on support from GitHub Actions and VS Code - run the same container locall
 
 See [devcontainers README.md](https://github.com/devcontainers/ci/blob/main/README.md).
 
-> `devcontainers/ci` contains a GitHub action and Azure DevOps task aimed at making it easier to re-use a Visual Studio Code dev container in a GitHub workflow or Azure DevOps pipeline.
+> `devcontainers/ci` contains a GitHub action and Azure DevOps task aimed at making it easier to reuse a Visual Studio Code dev container in a GitHub workflow or Azure DevOps pipeline.
 
 From VS Code release notes:
 

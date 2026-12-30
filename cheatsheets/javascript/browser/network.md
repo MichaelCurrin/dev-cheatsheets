@@ -12,7 +12,7 @@ navigator.connection
 
 Attributes:
 
-- `.downloadlink` - bandwith speed in megabits/s.
+- `.downloadlink` - bandwidth speed in megabits/s.
 - `.effectiveType` - effective type such as `"3f"`.
 - `.rtt` - effective round-trip time.
 

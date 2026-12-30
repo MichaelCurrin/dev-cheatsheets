@@ -131,7 +131,7 @@ This is useful to set in your `~/.bashrc` file, so it is always set globally.
 
 ### Copy and move
 
-Here is an alternative, using aliases and flags instead of shell optios.
+Here is an alternative, using aliases and flags instead of shell options.
 
 [source](https://unix.stackexchange.com/questions/452865/are-there-any-disadvantages-of-setting-noclobber)
 

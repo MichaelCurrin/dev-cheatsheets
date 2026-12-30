@@ -366,7 +366,7 @@ You can add "checks" in your branch rules so that a PR can _only_ merge to maste
 ## Multiple workflow files
 
 You might split out to two workflow files such as one with a push trigger and app testing job and another with a release trigger and page build job, as below.
-To only build the site when creating a tag. This means you build less frequently but more _safely_ and deliberately from a tag. This is especially useful if there are multiple people working on your project and comitting merging to master.
+To only build the site when creating a tag. This means you build less frequently but more _safely_ and deliberately from a tag. This is especially useful if there are multiple people working on your project and committing merging to master.
 
 - `build.yml`
     ```yaml

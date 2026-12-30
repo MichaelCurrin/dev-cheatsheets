@@ -63,7 +63,7 @@ Provide a file, not a directory.
 $ deno cache index.ts
 ```
 
-Subsequent runs of that will **not** upgrade dependecies. Unless you follow the [Upgrade packages](#upgrade-packagse) section below.
+Subsequent runs of that will **not** upgrade dependencies. Unless you follow the [Upgrade packages](#upgrade-packagse) section below.
 
 
 ## Upgrade packages
@@ -148,7 +148,7 @@ This is not reliable though - as if you upgrade or delete/install dependencies o
 
 If you already lock versions, then upgrading them with `--reload` as above may not actually change anything. Even the subdependencies I think would not change, because a release of `1.2.3` should also (hopefully) lock external packages with versions. 
 
-Though, if the external package only locks within a **range** like `^3.4.5` in NPM, then if you use the upgrade command then you'll keep your direct dependenices frozen by version numbers but allow floating subdependencies to be upgraded.
+Though, if the external package only locks within a **range** like `^3.4.5` in NPM, then if you use the upgrade command then you'll keep your direct dependencies frozen by version numbers but allow floating subdependencies to be upgraded.
 
 This upgrade command could be used in conjunction with the lockfile I guess.
 

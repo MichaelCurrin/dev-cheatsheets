@@ -16,7 +16,7 @@ With 2 or 3 arguments.
 - `SUBSTRING(X, Y, Z)`
 - `SUBSTRING(X, Y)`
 
-Pass in a string, starting position, and optional count of characters. This constrasts with other programming characters where you might give the end index rather.
+Pass in a string, starting position, and optional count of characters. This contrasts with other programming characters where you might give the end index rather.
 
 Note numbering starts at `1`.
 
@@ -58,7 +58,7 @@ bcd
 Trim one character from both ends.
 
 ```sql
-SELECT SUBSTR("abcdef", 2, LENGTH("abcdef") -2); // i.e. get 6 - 2 = 4 characteers
+SELECT SUBSTR("abcdef", 2, LENGTH("abcdef") -2); // i.e. get 6 - 2 = 4 characters
 // bcde
 ```
 

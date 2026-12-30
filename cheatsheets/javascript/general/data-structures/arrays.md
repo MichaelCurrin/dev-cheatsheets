@@ -40,7 +40,7 @@ myArray[4] // there is not 5th element
 
 See also [splice](#splice-an-array) method.
 
-Get array of elements between a range. If you omit the second argument, it is implied as the lenght of the array (i.e. up to the end of the array).
+Get array of elements between a range. If you omit the second argument, it is implied as the length of the array (i.e. up to the end of the array).
 
 ```javascript
 myArray.slice(START_INDEX)

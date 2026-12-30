@@ -63,7 +63,7 @@ Check these pages to see officially allowed types.
 
 ### Resources
 
-Here are some less offical guides for more help.
+Here are some less official guides for more help.
 
 - [seesparkbox.com/foundry/semantic_commit_messages](https://seesparkbox.com/foundry/semantic_commit_messages)
 - [hackwild.com/article/semantic-git-commits](https://hackwild.com/article/semantic-git-commits/)

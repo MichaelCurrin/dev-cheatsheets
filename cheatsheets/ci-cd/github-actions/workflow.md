@@ -35,7 +35,7 @@ Alternatively specify a version e.g. `actions/checkout@v2`.
 
 ## Clear credentials
 
-If you do anything with secret data such as tokens, it recommended to add this paramter:
+If you do anything with secret data such as tokens, it recommended to add this parameter:
 
 ```yaml
 steps:

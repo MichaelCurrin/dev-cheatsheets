@@ -39,7 +39,7 @@ const promise2 = doSomething()
   .then(successCallback, failureCallback);
 ```
 
-A more concrete example. Functions could of course be anonymouse and inline.
+A more concrete example. Functions could of course be anonymous and inline.
 
 ```javascript
 function resolved(result) {

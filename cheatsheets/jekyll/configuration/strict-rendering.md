@@ -1,6 +1,6 @@
 ---
 title: Strict rendering
-description: How to force an error when getting a warnig on bad Liquid or frontmatter fields
+description: How to force an error when getting a warning on bad Liquid or frontmatter fields
 ---
 
 Jekyll is forgiving when you use a variable or key name or filter that does not exist. This can make debugging tricky. To stop these things failing silently, you can configure Jekyll to be stricter.

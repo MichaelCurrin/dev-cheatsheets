@@ -13,7 +13,7 @@ SEe [article](https://www.bonusbits.com/wiki/HowTo:Install_Locate_on_MacOS_with_
 
 From [manpage](https://man7.org/linux/man-pages/man1/locate.1.html) for Linux.
 
-Official descripton:
+Official description:
 
 > locate - list files in databases that match a pattern
 

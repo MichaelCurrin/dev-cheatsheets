@@ -62,8 +62,8 @@ Note that Normal can remove bold and dim but not colors, while Reset can remove 
 | Underline off         | 24   |
 | Blink start           | 5    |
 | Blink end             | 25   |
-| Inverse pallete start | 7    |
-| Inverse pallete end   | 27   |
+| Inverse palette start | 7    |
+| Inverse palette end   | 27   |
 | Conceal               | 8    |
 
 

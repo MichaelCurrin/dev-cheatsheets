@@ -108,7 +108,7 @@ I like the approach as above of locking to a compatible version `~> 2.5.1` to ge
 If you are more risk-tolerant, you can do `~> 2.5` which means that it will be `2.5.X` or `2.6.X` or `2.7.X` etc. but _not_ `3.X`.
 
 ```ruby
-# Float minor verson.
+# Float minor version.
 gem "minima", "~> 2.5.1"
 ```
 

@@ -1,6 +1,6 @@
 # Data structures
 
-YAML is a superset of JSON, so you can use JSON syntax, or the ligher YAML syntax, even without quotes.
+YAML is a superset of JSON, so you can use JSON syntax, or the lighter YAML syntax, even without quotes.
 
 
 ## Arrays

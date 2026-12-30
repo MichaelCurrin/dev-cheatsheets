@@ -132,7 +132,7 @@ $ npx prettier -w .
 
 ### Test commands
 
-Run an ad hoc command for experimenting with arguments. In Vue, you'll typicall have `vue-cli-service` installed directly and access it through `npm run COMMAND`, but you might want to explore the CLI using `npx`.
+Run an ad hoc command for experimenting with arguments. In Vue, you'll typically have `vue-cli-service` installed directly and access it through `npm run COMMAND`, but you might want to explore the CLI using `npx`.
 
 ```sh
 $ npx vue-cli-service --help

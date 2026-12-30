@@ -4,7 +4,7 @@
 ## Inline
 
 ### Syntax
-`style` tag with CSS as contnet.
+`style` tag with CSS as content.
 
 ### Example
 

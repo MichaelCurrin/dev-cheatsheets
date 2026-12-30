@@ -29,7 +29,7 @@ For CLI help, see cheatsheets:
 Choose an option below.
 
 - Go to [Download](https://www.postgresql.org/download/) page.
-- Follow the [Ubuntu Postgres download instructons](https://www.postgresql.org/download/linux/ubuntu/).
+- Follow the [Ubuntu Postgres download instructions](https://www.postgresql.org/download/linux/ubuntu/).
     Make sure you install `ls_release` and `wget` first if needed.
     ```sh
     $ sudo apt-get install lsb-release wget -y
@@ -145,7 +145,7 @@ See [create user][] docs.
 
 [create user]: https://www.postgresql.org/docs/current/app-createuser.html
 
-Grant priviledges:
+Grant privileges:
 
 ```sql
 GRANT ALL PRIVILEGES ON DATABASE my_database TO my_user;
@@ -222,7 +222,7 @@ postgres=# \password
 
 From [question on forum](https://serverfault.com/questions/110154/whats-the-default-superuser-username-password-for-postgres-after-a-new-install/325596)
 
-You cannot read the original value of an encryped password. But you can set a new one.
+You cannot read the original value of an encrypted password. But you can set a new one.
 
 ### List users
 

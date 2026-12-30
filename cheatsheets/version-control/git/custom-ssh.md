@@ -29,7 +29,7 @@ You'll need to explicitly tell the SSH command to recognize that file.
 
 Two approaches. One sets the config value on an existing repo and another at the point you clone.
 
-Both work fine and will perist the config value in the local repo config.
+Both work fine and will persist the config value in the local repo config.
 
 Your global config is not affected.
 

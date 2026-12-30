@@ -122,7 +122,7 @@ Under `matrix`, you can set any variable name and pass it an array, then use the
           foo-version: ${{ matrix.foo-version }}
     ```
 
-Example - here the `x` is a literal character that gets interpeted for you by an action.
+Example - here the `x` is a literal character that gets interpreted for you by an action.
 
 ```yaml
 matrix:

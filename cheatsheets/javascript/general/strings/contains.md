@@ -48,7 +48,7 @@ x.search('z')
 ```
 
 
-## Count occurences
+## Count occurrences
 
 Based on MDN docs.
 

@@ -3,7 +3,7 @@ title: Registries
 description: How import Deno packages from various registries
 ---
 
-Note the GH and NPM imports might still be experimenal features.
+Note the GH and NPM imports might still be experimental features.
 
 
 ## Deno standard library
@@ -63,7 +63,7 @@ If you want to install an NPM package in a Deno project, you can do that using o
 
 They might not store anything themselves directly but might just point to NPM.
 
-The CDN will give you a choice of optmized builds and multiple files to choose from. Such as minified or not. And CommonJS or ESModule.
+The CDN will give you a choice of optimized builds and multiple files to choose from. Such as minified or not. And CommonJS or ESModule.
 
 You can reference the CDN URL in your Deno TS code or directly in your browser as an ES Module. These CDN URLs are reusuable - they also provide instructions on how to use in Deno, the browser, etc. Sometimes you need a URL flag to indicate that that you need a Deno-specific module.
 

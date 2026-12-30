@@ -7,7 +7,7 @@
 [URL encoding]: {% link cheatsheets/web/html/encode-and-escape/url-encoding.md %}
 
 
-## Fuctions
+## Functions
 
 - `encodeURI`
     - Encode an entire URL. Preserves the domain and characters like `?` and `=`.

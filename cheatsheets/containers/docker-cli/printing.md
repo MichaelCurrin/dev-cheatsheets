@@ -1,7 +1,7 @@
 # Printing
 
 
-Docker image building is quite by default with the new build kit. This hides long install output, but can also mean you `echo` commands for debuggin don't appear.
+Docker image building is quite by default with the new build kit. This hides long install output, but can also mean you `echo` commands for debugging don't appear.
 
 Here are changes to make, based on [SO][] answers.
 

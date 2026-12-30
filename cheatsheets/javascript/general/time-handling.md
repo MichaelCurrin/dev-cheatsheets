@@ -174,7 +174,7 @@ new Date(Date.UTC(2020, 1, 2, 3, 4, 5))
 
 Convert timestamp to datetime.
 
-Timestamp is in milliseconds, otherewise it is like unix timestamp (which is in seconds).
+Timestamp is in milliseconds, otherwise it is like unix timestamp (which is in seconds).
 
 ```javascript
 const datetime = new Date(1000000000000)

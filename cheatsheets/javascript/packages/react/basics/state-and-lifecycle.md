@@ -160,7 +160,7 @@ ReactDOM.render(
 
 React might batch `setState` requests for performance.
 
-The values of `this.props` and `this.state` may be updated asychronously. So this may **fail** to update correctly.
+The values of `this.props` and `this.state` may be updated asynchronously. So this may **fail** to update correctly.
 
 ```js
 this.setState({

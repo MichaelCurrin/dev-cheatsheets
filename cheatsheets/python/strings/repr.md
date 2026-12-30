@@ -1,6 +1,6 @@
 # Representing objects
 
-Rather than just getting the string-formatted version of an object, you can get the string reprentation.
+Rather than just getting the string-formatted version of an object, you can get the string representation.
 
 The latter means `None` will appear as `None` and not an empty string, and that strings have quotes around them.
 

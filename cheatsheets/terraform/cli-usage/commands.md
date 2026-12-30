@@ -1,6 +1,6 @@
 # Commands
 
-See [Commmands](https://www.terraform.io/docs/commands/index.html) in the docs. The menu on the left there covers each command in detail.
+See [Commands](https://www.terraform.io/docs/commands/index.html) in the docs. The menu on the left there covers each command in detail.
 
 Here is the help for Terraform `0.12`. Using `-help` will show the same output.
 

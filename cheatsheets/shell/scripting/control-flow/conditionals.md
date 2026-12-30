@@ -44,7 +44,7 @@ See also [if else][] section for more info on how to do tests and `if` statement
 
 ## String conditions
 
-Examples are not show for all, since the patter is the same.
+Examples are not show for all, since the pattern is the same.
 
 ### Empty
 

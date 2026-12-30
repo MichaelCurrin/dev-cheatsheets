@@ -179,7 +179,7 @@ useEffect(() => {
 }, [posts]) 
 ```
 
-However, this can result in an infinite loop - if you add a log statement inside you'll the effect run continously.
+However, this can result in an infinite loop - if you add a log statement inside you'll the effect run continuously.
 
 An [article][] recommended using the count instead.
 

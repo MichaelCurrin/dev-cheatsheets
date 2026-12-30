@@ -24,7 +24,7 @@ But you can add your attributes to check them. And warn if they are unused.
 ```typescript
 import { FS } from 'react'
 
-interfact FooProps {
+interface FooProps {
   foo: number;
   bar: string;
 }

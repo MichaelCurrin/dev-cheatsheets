@@ -5,7 +5,7 @@ Patterns for Pull Request URLs, with examples.
 
 ## HTML
 
-### Convesation
+### Conversation
 
 The main view with description and comments.
 

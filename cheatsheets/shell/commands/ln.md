@@ -72,9 +72,9 @@ $ ls -l my-dir
 my-symlink -> ../my-target.txt
 ```
 
-Note how the reuslt using `../`.
+Note how the result using `../`.
 
-Without the `-r` flag, the created link would be **invalid** - tThe symlink would point to a file as `./my-target.txt` in its _own_ directory rather than one level up.
+Without the `-r` flag, the created link would be **invalid** - the symlink would point to a file as `./my-target.txt` in its _own_ directory rather than one level up.
 
 e.g.
 

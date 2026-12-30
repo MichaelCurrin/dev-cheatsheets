@@ -40,7 +40,7 @@ Note spaces are optional, so `-f3` and `-f 3` both work.
 Examples below assume this value. 
 
 
-## Delimeter
+## Delimiter
 
 ```
      -d delim
@@ -94,7 +94,7 @@ $ VALUE="first second third fourth fifth"
 
 Testing `cut`.
 
-No delimeter set gets everything.
+No delimiter set gets everything.
 
 ```console
 $ echo $VALUE | cut -f 1

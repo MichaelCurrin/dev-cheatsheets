@@ -92,7 +92,7 @@ jobs:
 
 #### Skip on CI commit message
 
-Add a condition to skip if the commit message containts a phrase - here we use `[ci skip]`.
+Add a condition to skip if the commit message contains a phrase - here we use `[ci skip]`.
 
 ```yaml
 jobs:

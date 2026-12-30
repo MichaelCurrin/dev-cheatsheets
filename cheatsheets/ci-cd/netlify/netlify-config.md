@@ -59,7 +59,7 @@ For sensitive environment variables, you might have to make an environment permi
     
 ## Functions
 
-Choose a directory to load serveless functions and background functions from.
+Choose a directory to load serverless functions and background functions from.
 
 Defaults to `netlify/functions` if not set.
   

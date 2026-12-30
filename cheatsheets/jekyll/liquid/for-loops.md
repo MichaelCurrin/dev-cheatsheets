@@ -78,7 +78,7 @@ e.g.
 {% endfor %}
 ```
 
-Using `last` is useful if you are rendering a separator. Like a comma between JSON values or a pipe symbol `|` beween items in a menu.
+Using `last` is useful if you are rendering a separator. Like a comma between JSON values or a pipe symbol `|` between items in a menu.
 
 ```liquid
 {

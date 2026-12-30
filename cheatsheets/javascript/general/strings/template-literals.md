@@ -3,7 +3,7 @@
 
 ## Basic
 
-Subsitute a JS expression in a string. 
+Substitute a JS expression in a string.
 
 ```javascript
 const x = 'abc'

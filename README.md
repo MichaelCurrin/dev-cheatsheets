@@ -81,4 +81,4 @@ If use a significant portion of it in your own repo, you must include a copy of 
 
 Forks will by default include a copy of the license.
 
-If you adapt this repo not intended to contributing back from your fork, then you need to add a copy of the orignal license as `LICENSE-source` and then you only need your own name only in `LICENSE`.
+If you adapt this repo not intended to contributing back from your fork, then you need to add a copy of the original license as `LICENSE-source` and then you only need your own name only in `LICENSE`.

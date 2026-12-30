@@ -1,6 +1,6 @@
 ---
 logo: docker
-description: Guide to synax for a `Dockerfile` file
+description: Guide to syntax for a `Dockerfile` file
 ---
 # Dockerfile
 

@@ -9,4 +9,4 @@ You can use the [eslint-plugin-react-hooks][] package to enforce this, as covere
 ## Rules
 
 - Only use hooks within a function. A functional component or a custom hook. Not in plain JS or a class component.
-- Only use hooks at the top level of a component. Not inside loops, conditions (hooks cannot be conditional), or nested functons. This allows React to preserve the state between mutliple `useState` and `useEffect` calls.
+- Only use hooks at the top level of a component. Not inside loops, conditions (hooks cannot be conditional), or nested functions. This allows React to preserve the state between multiple `useState` and `useEffect` calls.

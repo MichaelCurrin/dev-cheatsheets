@@ -57,7 +57,7 @@ Library stubs not installed for "requests" (or incompatible with Python 3.9)
 
 ### Install using requirements file
 
-After you know what types you need, then you should switch to this approach with name added to your `requirements-dev.txt` file. Then everytime someone sets up your project on their machine, it will include types.
+After you know what types you need, then you should switch to this approach with name added to your `requirements-dev.txt` file. Then every time someone sets up your project on their machine, it will include types.
 
 1. Set up the file with content like:
     ```

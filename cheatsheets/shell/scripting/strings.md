@@ -180,7 +180,7 @@ world
 
 #### Using escaped newline character
 
-You can also use `\n` for a newline. But you need to use `-e` flag to evaulate newlines (need in Bash but ZSH doesn't need the flag).
+You can also use `\n` for a newline. But you need to use `-e` flag to evaluate newlines (need in Bash but ZSH doesn't need the flag).
 
 ```sh
 X="A\nB\nC"
@@ -348,7 +348,7 @@ But, the heredoc does have the advantage that you can use single and double quot
 
 Note you can use anything, but `EOF` is the common term to start and end the shell heredoc.
 
-The last occurence should be on a line of its own, without indentation and without characters after it.
+The last occurrence should be on a line of its own, without indentation and without characters after it.
 
 In one situation, I found `EOF)` as the last line was actually valid in my shell, but in a CI flow I got a linting error.
 
@@ -411,7 +411,7 @@ Unquoted
 
 Note double quotes on `echo` to keep newlines.
 
-Example - note escaped backticks to prevent executation.
+Example - note escaped backticks to prevent execution.
 
 ```sh
 cat << EOF > README.md
@@ -561,7 +561,7 @@ EOT;
 
 #### JavaScript
 
-In JavaScript, you would do use backticks. This will evaulate expressions though.
+In JavaScript, you would do use backticks. This will evaluate expressions though.
 
 - `index.js` for JavaScript.
     ```javascript

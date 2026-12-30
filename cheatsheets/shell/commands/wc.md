@@ -68,7 +68,7 @@ $ wc -l < path
 123
 ```
 
-### Count lenth of stdin
+### Count length of stdin
 
 ```console
 $ echo "abc

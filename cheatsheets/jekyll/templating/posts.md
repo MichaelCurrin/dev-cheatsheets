@@ -19,7 +19,7 @@ Using `category` only accepts a single value.
 
 ### Set categories field
 
-Using `categories` lets you use specifiy multiple values.
+Using `categories` lets you use specify multiple values.
 
 Either by using spaces between words in a string - this is normally just a single string in YAML but Jekyll does magic to convert to a array.
 

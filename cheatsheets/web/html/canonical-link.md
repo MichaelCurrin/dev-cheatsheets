@@ -17,7 +17,7 @@ e.g.
 
 When there is a risk of duplicate content across your pages, websites, or your cross-post on a blog and your own website, you can use this metatag to tell a search engine crawler which page is "preferred".
 
-If you do not set this field, then a crawler will prefer the _first_ page it sees and conside all the rest duplicates and _not_ show them in search results.
+If you do not set this field, then a crawler will prefer the _first_ page it sees and consider all the rest duplicates and _not_ show them in search results.
 
 See [article](https://yoast.com/rel-canonical/) on Yoast.com for more info.
 

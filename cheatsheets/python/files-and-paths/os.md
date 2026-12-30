@@ -69,7 +69,7 @@ os.check(path, os.R_OK)
 # Write
 os.check(path, os.W_OK)
 
-# Execte
+# Execute
 os.check(path, os.X_OK)
 ```
 

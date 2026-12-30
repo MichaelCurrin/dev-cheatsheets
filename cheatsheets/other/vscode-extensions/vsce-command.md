@@ -191,7 +191,7 @@ These are implied as ignored and not needed to be listed there:
 - `package-lock.json`
 - `.vscode`
 
-Note that you do need to explicitly igore dotfiles, such as `.github` or `.github`.
+Note that you do need to explicitly ignore dotfiles, such as `.github` or `.github`.
 
 ### Ignore rules
 

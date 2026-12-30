@@ -9,7 +9,7 @@ See [Case](https://www.w3schools.com/sql/sql_case.asp) on W3 Schools.
 CASE
   WHEN condition1 THEN result1
   WHEN condition2 THEN result2
-  WHEN conditionN THEN resultN
+  WHEN condition THEN resultN
   ELSE result
 END; 
 ```

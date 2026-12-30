@@ -13,9 +13,9 @@ Add a `.dockerignore` file to the context directory. That will exclude files and
 
 ## Benefits
 
-- Keeps the image size down and free of clutter like docs, the Git repo, cache files, pacakages, and dev files like tests.
+- Keeps the image size down and free of clutter like docs, the Git repo, cache files, packages, and dev files like tests.
 - Improves security - stop local configs with credentials from getting added to the image.
-- Improves build time. Whenever you make a change to a file in the repo recognized by `COPY . .`, then the entire layer for that has to be rebuilt. So if you have any irrevelant (docs) or frequently changing files (build cache), then ignore those.
+- Improves build time. Whenever you make a change to a file in the repo recognized by `COPY . .`, then the entire layer for that has to be rebuilt. So if you have any irrelevant (docs) or frequently changing files (build cache), then ignore those.
 
 
 ## Syntax

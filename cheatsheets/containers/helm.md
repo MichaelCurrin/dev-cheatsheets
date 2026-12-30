@@ -1,6 +1,6 @@
 ---
 title: Helm
-description: The package manager for Kubernetes and managin charts
+description: The package manager for Kubernetes and managing charts
 ---
 
 ## Links

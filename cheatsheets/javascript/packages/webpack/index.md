@@ -90,7 +90,7 @@ module.exports = {
     filename: 'bundle.js',
     // Using internal chunk id.
     filename: '[id].bundle.js', 
-    // Using fiel hash.
+    // Using file hash.
     filename: '[contenthash].bundle.js', 
     // Multiple rules.
     filename: '[name].[contenthash].bundle.js',
@@ -171,7 +171,7 @@ module.exports = {
 ```
 
 
-## Exclude external depedencies
+## Exclude external dependencies
 
 Webpack's default behavior is to include your dependencies (like React) in your output bundle JS file.
 

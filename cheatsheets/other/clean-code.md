@@ -13,7 +13,7 @@ On how to write clean code, according to Uncle Bob. He has a blog, gives talks a
 Quotes by Uncle Bob and others he references in the video. My comments are in brackets.
 
 - The only way to go fast is to go well. (And in coding that means to stay clean.)
-- If we all checkin a module (into version control) so it is better than when we checked it out, then all our code would get better with time.
+- If we all checking a module (into version control) so it is better than when we checked it out, then all our code would get better with time.
 
 What is clean code?
 

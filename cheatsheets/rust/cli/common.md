@@ -155,7 +155,7 @@ This is faster than doing build command.
 $ cargo check
 ```
 
-It will install dependencies If you removed a package from `Cargo.toml`, this comamnd will also remove the unnecessary dependencies from the lockfile.
+It will install dependencies If you removed a package from `Cargo.toml`, this command will also remove the unnecessary dependencies from the lockfile.
 
 ### Build package
 
@@ -196,7 +196,7 @@ Cargo is a package manager, not a compiler. It runs the Rustc compiler for you (
 
 ### Compile
 
-Output a binary using `rustrc` compiler. This useful if you have a Rust project which is not structured for distribution as a Cargo pacakge.
+Output a binary using `rustrc` compiler. This useful if you have a Rust project which is not structured for distribution as a Cargo package.
 
 The `cargo build` command will run the `rustc` compiler internally.
 
@@ -267,5 +267,5 @@ e.g. `/Users/mcurrin/repos/rust-project-template/target/doc/rust_project_templat
 
 Relative paths are used for assets - e.g. `href="../normalize.css"`.
 
-This doc sites does't seem to need a web server to run. In fact, if you start a web server in `doc/rust_project_template`, you'll be unable to load assets on level up. So you will have to start a web server in `doc` where there is no `index.html` file, then navgiate to `/rust_project_template/`.
+This doc sites doesn't seem to need a web server to run. In fact, if you start a web server in `doc/rust_project_template`, you'll be unable to load assets on level up. So you will have to start a web server in `doc` where there is no `index.html` file, then navigate to `/rust_project_template/`.
 

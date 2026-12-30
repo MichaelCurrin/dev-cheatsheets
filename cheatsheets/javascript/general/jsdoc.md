@@ -5,7 +5,7 @@ description: Writing docstrings for JS functions
 
 JSDoc is a standard for documenting JavaScript code, particularly for adding docstrings to functions. By using JSDoc, you can provide clear and structured documentation for your code, including information about function parameters, return values, and more. This might help with intellisense suggestions and validation too. This page will guide you through the basics of JSDoc and its usage.
 
-IDEs like VS Code support synax highlighting to help write the docstrings.
+IDEs like VS Code support syntax highlighting to help write the docstrings.
 
 
 ## Resources
@@ -141,7 +141,7 @@ Note use of _titlecase_.
 
 e.g.
 
-```javascipt
+```javascript
 /**
  * @param {Object} employee - The employees who is responsible for the project.
  */
@@ -149,7 +149,7 @@ e.g.
 
 You can break out the attributes using the name of the key.
 
-```javascipt
+```javascript
 /**
  * @param {Object} employee - The employees who is responsible for the project.
  * @param {string} employee.name - The name of the employee.

@@ -1,6 +1,6 @@
 ---
 title: Compile
-description: Generate a single binary executable from your TS scrips
+description: Generate a single binary executable from your TS scripts
 ---
 
 In Deno v1.6, the `compile` command was added. It outputs a module and its dependencies as a single binary. It uses the current directory's name.

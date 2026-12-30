@@ -3,7 +3,7 @@ description: Working with environment variables in Python
 ---
 # Environment
 
-We typicall use the Python [os](https://docs.python.org/3/library/os.html) library for environment variables.
+We typically use the Python [os](https://docs.python.org/3/library/os.html) library for environment variables.
 
 Using `os.environ` is the preferred way. Avoiding using `os.getenv('FOO')` and `os.putenv('FOO')`, since the latter does not update `os.environ`.
 

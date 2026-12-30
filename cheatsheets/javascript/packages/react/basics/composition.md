@@ -43,7 +43,7 @@ function FancyBorder(props) {
 }
 ```
 
-### Use custom childen
+### Use custom children
 
 Here is an alternative approach from the docs, using custom names for _left_ and _right_ components.
 

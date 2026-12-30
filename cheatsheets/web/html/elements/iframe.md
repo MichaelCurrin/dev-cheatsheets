@@ -40,7 +40,7 @@ description: The Inline Frame element
 
 ### Avo
 
-With title for accessibilty.
+With title for accessibility.
 
 ```html
 <iframe title="Wikipedia page for Avocados" src="https://en.wikipedia.org/wiki/Avocado"></iframe>

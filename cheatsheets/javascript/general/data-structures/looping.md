@@ -197,7 +197,7 @@ for (const letter of letters) {
 // c
 ```
 
-Get the index _and_ the value, using `Object.entries`. Compare wih `enumerate` in Python.
+Get the index _and_ the value, using `Object.entries`. Compare with `enumerate` in Python.
 
 ```javascript
 const letters = ['a', 'b', 'c'];
@@ -340,7 +340,7 @@ Use either:
 
 The modern way of doing loops.
 
-This is based on `map` function in Functional Progamming languages like Haskell. See also `map` function and _list comprehensions_ in Python.
+This is based on `map` function in Functional Programming languages like Haskell. See also `map` function and _list comprehensions_ in Python.
 
 It is useful for performing a transformation on an array without side effects (while a `for` or `.forEach` loop accesses a variable outsides its scope block normally). You can also chain multiple `.map` calls together and use them with `.filter` and `.reduce`.
 
@@ -392,7 +392,7 @@ letters.forEach(x => console.log(x.toUpperCase()))
 // C
 ```
 
-It also returns `undefined`, so if you want to persist values you need to initalize an array and push to it.
+It also returns `undefined`, so if you want to persist values you need to initialize an array and push to it.
 
 ```javascript
 const letters = ["a", "b", "c"]

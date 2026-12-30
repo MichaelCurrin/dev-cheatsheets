@@ -18,7 +18,7 @@
 </figure>
 ```
 
-Altenate caption:
+Alternate caption:
 
 ```liquid
 <figcaption>

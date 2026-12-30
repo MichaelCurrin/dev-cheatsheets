@@ -42,7 +42,7 @@ Generate patch i.e. diff for each commit.
 See [Stat](#stat) below.
 
 ```
---pretty=FORAMT
+--pretty=FORMAT
 ```
 
 See [Pretty formats](#pretty-formats).

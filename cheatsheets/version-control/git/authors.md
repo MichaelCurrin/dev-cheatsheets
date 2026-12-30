@@ -33,7 +33,7 @@ If you just want to change the **most recent** commit, just **amend** the commit
 $ git commit --amend --no-edit --reset-author
 ```
 
-Setting `--reset-author` is useful if you are changing someone else's commit and want to appear as commiter. And also if you changed your Git config to another name and email address and you want to this to reflect.
+Setting `--reset-author` is useful if you are changing someone else's commit and want to appear as committer. And also if you changed your Git config to another name and email address and you want to this to reflect.
 
 Set a specific author:
 

@@ -8,7 +8,7 @@ description: Builtin Python package for interacting with a SQLite database
 
 ### Import
 
-```pyhton
+```python
 import sqlite3
 ```
 

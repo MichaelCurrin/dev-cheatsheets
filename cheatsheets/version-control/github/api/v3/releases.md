@@ -16,7 +16,7 @@ For tags, you cannot use `latest`, you have to use a specific value.
 - Releases - empty list [https://api.github.com/repos/golang/go/releases](https://api.github.com/repos/golang/go/releases), and `latest` gives an error as not found.
 - Tags - [https://api.github.com/repos/golang/go/tags](https://api.github.com/repos/golang/go/tags)
 
-### Attemps
+### Attempts
 I got this from the API could could not get it to work with a SHA.
 
 ```

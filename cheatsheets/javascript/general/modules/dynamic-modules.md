@@ -19,7 +19,7 @@ Use a dynamic import.
 const fs = import('fs')
 ```
 
-Unforunately, I can't figure out what to do next.
+Unfortunately, I can't figure out what to do next.
 
 The methods on the object are not so useful.
 

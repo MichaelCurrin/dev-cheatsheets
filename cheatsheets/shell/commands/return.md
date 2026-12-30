@@ -37,7 +37,7 @@ return 0
 
 ### Failure
 
-Similar to `exit 1` but won't abort scrit.
+Similar to `exit 1` but won't abort script.
 
 ```sh
 return 1

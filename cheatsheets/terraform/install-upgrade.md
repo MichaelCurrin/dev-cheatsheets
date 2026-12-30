@@ -31,7 +31,7 @@ $ tar xzvf terraform_1.0.5_darwin_amd64.zip
 $ mv terraform /usr/local/bin
 ```
 
-Or, if you want to keep it separate from any existing Terraform versions intalled.
+Or, if you want to keep it separate from any existing Terraform versions installed.
 
 ```sh
 $ mv terraform /usr/local/bin/terraform1.0
@@ -73,7 +73,7 @@ $ brew upgrade hashicorp/tap/terraform
 
 ## Ubuntu/Debian on Linux
 
-You can use `apt` / `apt-get` to manage Terraform. But first you hav to add to your Debian repositorities.
+You can use `apt` / `apt-get` to manage Terraform. But first you have to add to your Debian repositorities.
 
 1. Add the HashiCorp GPG key:
     ```sh

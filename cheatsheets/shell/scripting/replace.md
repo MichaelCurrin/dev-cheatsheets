@@ -311,7 +311,7 @@ If you are used to the GNU (Linux) `sed`, you can set it up on macOS too.
 $ brew install gnu-sed
 ```
 
-Add to `.bashrc` or `.zshrc` to make is accesible.
+Add to `.bashrc` or `.zshrc` to make is accessible.
 
 ```sh
 export PATH="/usr/local/opt/gnu-sed/libexec/gnubin:$PATH"

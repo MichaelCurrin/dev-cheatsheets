@@ -87,7 +87,7 @@ Note that if you use anything Deno-specific, it won't be recognized.
 e.g. `Deno.args`, which is intended for the CLI anyway.
 
 
-## Optmization production builds
+## Optimization production builds
 
 ### Minification
 

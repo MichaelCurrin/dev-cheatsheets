@@ -37,7 +37,7 @@ npm install <tarball url>
 npm install <git:// url>
 npm install <github username>/<github project>
 
-aliases: i, isntall, add
+aliases: i, install, add
 common options: [--save-prod|--save-dev|--save-optional] [--save-exact] [--no-save]
 ```
 
@@ -50,7 +50,7 @@ Some common or useful flags.
 | ---------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | `-D, --save-dev`                               | Save to dev dependencies. By default, installs are saved to prod dependencies without any flag (at least on newer NPM versions).                                                |
 | `-G, -g, --global`                             | Install as a global dependency.                                                                                                                                                 |
-| `--production, --only=prod, --only=production` | Install only prod dependecies from `package.json` file.                                                                                                                         |
+| `--production, --only=prod, --only=production` | Install only prod dependencies from `package.json` file.                                                                                                                         |
 | `-E, --save-exact`                             | Saved dependencies will be configured with an exact version rather than using npm's default semver range operator. e.g. `1.2.3` instead of `^1.2.3` if doing `npm install foo`. |
 
 

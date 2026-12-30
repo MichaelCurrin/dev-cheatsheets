@@ -4,7 +4,7 @@ Set warnings as errors.
 
 Read more in [Warnings](https://docs.python.org/3/library/warnings.html) in the Python docs.
 
-## Env variable appraoch
+## Env variable approach
 
 ```sh
 export PYTHONWARNINGS="error::DeprecationWarning"

@@ -1,6 +1,6 @@
 # Express
 
-Express is a Node web application framwork, which can be used for serving static assets, building APIs and integratng with middlewares.
+Express is a Node web application framework, which can be used for serving static assets, building APIs and integratng with middlewares.
 
 ### Resources
 

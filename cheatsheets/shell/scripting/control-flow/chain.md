@@ -1,6 +1,6 @@
 # Chain
 
-Use a check in a chain, without usng `if-else`.
+Use a check in a chain, without using `if-else`.
 
 ```console
 $ true && echo 'True' || echo 'False'

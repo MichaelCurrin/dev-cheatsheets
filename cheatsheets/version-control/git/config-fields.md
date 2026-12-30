@@ -212,7 +212,7 @@ Generated message:
 Merge remote-tracking branch 'refs/remotes/origin/master' into master
 ```
 
-However, you may want to be more explict with your merge. Such as if you do `git pull origin my-feature` then `git merge` probably needs to be `git merge origin/my-feature`.
+However, you may want to be more explicit with your merge. Such as if you do `git pull origin my-feature` then `git merge` probably needs to be `git merge origin/my-feature`.
 
 Alternatively, you can do this to pull and merge in one move, avoiding the error. Maybe as an alias.
 

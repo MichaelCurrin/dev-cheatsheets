@@ -90,7 +90,7 @@ Or with `lol` git alias.
 $ git --no-pager lol -40
 ```
 
-These long comamnds can be aliased as well.
+These long commands can be aliased as well.
 
 
 

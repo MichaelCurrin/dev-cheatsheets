@@ -1,6 +1,6 @@
 ---
 title: Pyenv
-description: Manage multipe versions of Python
+description: Manage multiple versions of Python
 ---
 
 "Simple Python version management"

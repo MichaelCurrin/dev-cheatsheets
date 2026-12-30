@@ -26,7 +26,7 @@ If you use pure browser-based JavaScript, you miss out on things that other lang
     - Deployment, optimization and conversion between languages or to older versions of JS.
 - Running a script as local file.
 - Create a GUI.
-- Do logic which is obscured from the user, so can include more expensive API calls, requests to a database, use of secret credentials, caching a respose to use.
+- Do logic which is obscured from the user, so can include more expensive API calls, requests to a database, use of secret credentials, caching a response to use.
 
 There are many tasks covered in the next section which are difficult, impractical or impossible using _only_ the browser. Using Node means you can run these tasks locally or in the cloud, at speed, without a browser running (or even installed).
 

@@ -124,7 +124,7 @@ Be sure to specify wrapping indentation level at 4 spaces to make the output app
 print(json.dumps(my_obj, indent=4)
 ```
 
-Alternatively, use the `pprint` built which will also wrap data stuctures for easy reading but does not impose JSON on everything. For example, JSON does not handle datetime object so you'd have to stringify those with `str(value)` _before_ you convert to JSON.
+Alternatively, use the `pprint` built which will also wrap data structures for easy reading but does not impose JSON on everything. For example, JSON does not handle datetime object so you'd have to stringify those with `str(value)` _before_ you convert to JSON.
 
 ```python
 import pprint

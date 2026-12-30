@@ -105,7 +105,7 @@ Explicit indices - starting at one.
 fmt.Printf("%[2]d %[1]d\n", 12, 45")
 ```
 
-Reuse a value and adding octal and hexidecimal:
+Reuse a value and adding octal and hexadecimal:
 
 ```go
 fmt.Printf("%d %#[1]o %#[1]x\n", 12")

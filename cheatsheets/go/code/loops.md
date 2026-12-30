@@ -63,4 +63,4 @@ for {
 ## Keywords
 
 - `break`
-- `contine`
+- `continue`

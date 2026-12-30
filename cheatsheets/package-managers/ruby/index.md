@@ -3,8 +3,6 @@ title: Ruby
 logo: ruby
 ---
 
-
-
 ### Related
 
 - [Ruby version managers]({% link cheatsheets/ruby/ruby-managers.md %})

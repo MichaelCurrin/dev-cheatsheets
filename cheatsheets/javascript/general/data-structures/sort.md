@@ -72,7 +72,7 @@ myObjects.sort((a, b) => a.title - b.title)
 
 The type of element doesn't matter here as the value isn't used.
 
-Generate a random number from `0` to `1` and substract it from `0.5`. Half the time above, half the time below, so that will give random sort order.
+Generate a random number from `0` to `1` and subtract it from `0.5`. Half the time above, half the time below, so that will give random sort order.
 
 ```javascript
 myArray.sort((a, b) => 0.5 - Math.random());

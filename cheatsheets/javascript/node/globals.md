@@ -2,7 +2,7 @@
 
 ## Available
 
-Node.js will inject these for you - you do not need to do explicity import/require.
+Node.js will inject these for you - you do not need to do explicitly import/require.
 
 See a full list in the docs
 
@@ -173,6 +173,6 @@ document
 fetch
 ```
 
-You should avoid using `window` in general anyway as it allows a wider scope (permissions issue) and there maybe collissions. Only if your use an external script like for Google Analytics that needs you to put something on `window`.
+You should avoid using `window` in general anyway as it allows a wider scope (permissions issue) and there maybe collisions. Only if your use an external script like for Google Analytics that needs you to put something on `window`.
 
 You can use a polyfill such as `node-fetch` to allow use of `fetch`.

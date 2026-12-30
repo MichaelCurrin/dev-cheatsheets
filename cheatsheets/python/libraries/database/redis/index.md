@@ -21,9 +21,9 @@ Using Redis through a Python application means seamless access to rich data stru
 
 ## Use cases
 
-- Integrate Redis with Flask for enhanced sesion management and caching.
+- Integrate Redis with Flask for enhanced session management and caching.
 - Use Redis as a cache backend or session store in Django to streamline data access and improve app load times.
-- For async web frameworks like FastAPI or Tornado, use Redis for tasks like backgorund job processing and message queing for responsive apps that can handle concurent requests gracefully.
+- For async web frameworks like FastAPI or Tornado, use Redis for tasks like background job processing and message queueing for responsive apps that can handle concurrent requests gracefully.
 
 ## Install the Python Redis client
 

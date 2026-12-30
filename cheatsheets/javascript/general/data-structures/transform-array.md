@@ -87,7 +87,7 @@ Promise.resolve([ 'a', 'b', 'c' ] )
 
 When using `.then` promise chains with `map`, be careful about how you pass functions. 
 
-In other languages, you could use something like `.then(console.log)` if there is a single paramter but for JS you need to specify a variable. e.g. `.then(x => console.log(x))`
+In other languages, you could use something like `.then(console.log)` if there is a single parameter but for JS you need to specify a variable. e.g. `.then(x => console.log(x))`
 
 
 
@@ -97,7 +97,7 @@ In other languages, you could use something like `.then(console.log)` if there i
 
 In formal Functional Programming languages like with Haskell,
 
-- You would use `map` as a function. Functional Progamming has no methods.
+- You would use `map` as a function. Functional Programming has no methods.
 - You would use two variable names instead of overwriting the same one, because all objects would be immutable.
 
 JavaScript is not strict here.

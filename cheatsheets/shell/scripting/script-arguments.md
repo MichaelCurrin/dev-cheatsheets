@@ -83,7 +83,7 @@ The difference matters more in a `for` loop.
         # - apple banana kiwi fruit
         ```
 - Unquoted
-    - `@` and `*` give the same result here. Newlines _and_ spaces separate data into items, constrast with quoted above.
+    - `@` and `*` give the same result here. Newlines _and_ spaces separate data into items, contrast with quoted above.
         ```sh
         for X in $@; 
           do echo "- $X"

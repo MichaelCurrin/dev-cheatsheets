@@ -46,7 +46,7 @@ async function getUser() {
 
 ### Promises
 
-```javscript
+```javascript
 axios.get('/users')
   .then(resp => {
     console.log(resp.data);

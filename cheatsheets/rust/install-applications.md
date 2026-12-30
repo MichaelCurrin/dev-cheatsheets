@@ -32,6 +32,6 @@ $ cargo-generate
 
 Note that approach installs all the package's dependencies and does a build for you. This can take a few minutes.
 
-You may also get weird errors in the applications that you won't know how to debug. Perhaps related to your OS or your vesion of Rust.
+You may also get weird errors in the applications that you won't know how to debug. Perhaps related to your OS or your version of Rust.
 
 If you prefer, go to the docs site or GH Releases section for the package and download a pre-compiled binary.

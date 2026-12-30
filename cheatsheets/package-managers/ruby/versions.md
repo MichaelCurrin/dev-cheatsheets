@@ -85,7 +85,7 @@ i.e. `2.5.X` with a minimum of `2.5.1`
 
 This last one is not so common.
 
-Compatible version but with minimum set - useful for avoiding vulnerabilties.
+Compatible version but with minimum set - useful for avoiding vulnerabilities.
 
 ```ruby
 gem "minima", "~> 2.5", ">= 2.5.1"

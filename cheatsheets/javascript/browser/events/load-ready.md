@@ -139,7 +139,7 @@ window.onload = function() {
 
 Check if DOM is available.
 
-- If it loaded already, you can't wait for DOM content loaded. So just wait 1 millsecond (I don't know why from the code snippet this is based on) and fire the function.
+- If it loaded already, you can't wait for DOM content loaded. So just wait 1 millisecond (I don't know why from the code snippet this is based on) and fire the function.
 - If it isn't, then it is still coming, so add a function to the DOM content loaded event.
 
 ```javascript

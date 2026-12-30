@@ -14,7 +14,7 @@ NPM docs:
 
 ## Base
 
-A `package.json` file, based partially on the default one you get fron `npm init` and accepting defaults. Spaces will be removed by NPM but help here for readability.
+A `package.json` file, based partially on the default one you get from `npm init` and accepting defaults. Spaces will be removed by NPM but help here for readability.
 
 **Sample**
 
@@ -42,7 +42,7 @@ The first half of the fields are useful for most projects.
 
 Notes:
 
-- The empty are added here for readibility and grouping of related areas - when you do an `npm` command which updates your `package.json` file, all the empty lines will be removed.
+- The empty are added here for readability and grouping of related areas - when you do an `npm` command which updates your `package.json` file, all the empty lines will be removed.
 - From the docs: "If you don’t plan to publish your package, the name and version fields are optional."
 - Optionally include "homepage" with a URL such as GitHub Pages to Netlify URL for the service or docs site.
 

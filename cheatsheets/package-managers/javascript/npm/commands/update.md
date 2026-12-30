@@ -62,7 +62,7 @@ Which could result in change in `package.json`:
 
 But, the package will **remain** within the initial bounds. So the command here would not upgrade from `1` to `2`. See the sections below for that.
 
-### install and ugprade
+### install and upgrade
 
 To get the same result, you can use `install` with an upgrade flag.
 

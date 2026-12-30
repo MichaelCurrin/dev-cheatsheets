@@ -75,7 +75,7 @@ Summary from [flexbox froggy](https://flexboxfroggy.com/).
 - `align-items` determines how the items as a whole are aligned within the container.
 
 
-## Jusify content
+## Justify content
 
 ```css
 #pond {

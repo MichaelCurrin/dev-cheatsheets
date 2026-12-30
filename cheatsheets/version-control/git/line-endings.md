@@ -18,7 +18,7 @@ You can edit files and commit then using one of the following line endings:
 
 You might also see "CR" or carriage return as the old style Windows line ending, but this is not an option in Git.
 
-## Vertify ling endings
+## Verify ling endings
 
 ```sh
 $ git ls-files --eol
@@ -34,7 +34,7 @@ i/lf    w/lf    attr/text=auto          README.md
 
 You can also pass a path to that.w
 
-## How to fix inconsisten line endings
+## How to fix inconsistent line endings
 
 You might get a message from `git status` like this: "LF will be replaced by CRLF". And if you check your `git diff` you might see `^M` throughout the file at the end of each line.
 

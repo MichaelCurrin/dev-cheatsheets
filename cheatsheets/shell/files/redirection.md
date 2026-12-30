@@ -96,7 +96,7 @@ $ CONTENT=$(< file.txt)
 
 ## Write multi-line content to file 
 
-This is useful for adding instructions in docs to copy and paste a comamnd.
+This is useful for adding instructions in docs to copy and paste a command.
 
 ```sh
 $ cat << EOF > hello.c

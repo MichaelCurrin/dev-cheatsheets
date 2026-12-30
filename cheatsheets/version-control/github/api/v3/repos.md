@@ -209,7 +209,7 @@ $ echo '"tag_name": "v2.0.0"' | grep '"tag_name":' | sed -E 's/.*"([^"]+)".*/\1/
 v2.0.0
 ```
 
-I originally found this using `wget`, but that is unneccessary for handling text and not downloading a file.
+I originally found this using `wget`, but that is unnecessary for handling text and not downloading a file.
 
 ```console
 $ (wget -qO- 'https://api.github.com/repos/MichaelCurrin/badge-generator/releases/latest' | 
@@ -243,7 +243,7 @@ Sample response:
 }
 ```
 
-Note that if you use `latest`, that is just an alias to say `v2.19.0` and its matching ID, so your JSON repsonse will still have the actual tag number and ID in it.
+Note that if you use `latest`, that is just an alias to say `v2.19.0` and its matching ID, so your JSON response will still have the actual tag number and ID in it.
 
 ### Homepage URL
 

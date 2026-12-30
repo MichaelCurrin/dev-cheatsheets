@@ -165,7 +165,7 @@ For the content:
 > - A description of the changes proposed in the pull request.
 > - @mentions of the person or team responsible for reviewing proposed changes.
 
-For example. Include exactly as it here with comments. The PR creator must then edit the messsage that is generated. Of course replace the username at the top with a maintainer's name.
+For example. Include exactly as it here with comments. The PR creator must then edit the message that is generated. Of course replace the username at the top with a maintainer's name.
 
 ```markdown
 @MichaelCurrin

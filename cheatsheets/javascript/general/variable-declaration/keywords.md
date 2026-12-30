@@ -65,7 +65,7 @@ x.foo = 'bar'
 
 ### const keyword
 
-A `const` variable cannot be updated or re-declared.
+A `const` variable cannot be updated or redeclared.
 
 ```javascript
 const x = 1

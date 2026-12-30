@@ -1,6 +1,6 @@
 ---
 title: All
-description: Manage all your project's dependecies together
+description: Manage all your project's dependencies together
 ---
 
 

@@ -175,7 +175,7 @@ $ git diff HEAD~5..HEAD~7
 
 ### No index option
 
-Compare when at least one of the filse is out the repo, or the entire command is run outside the repo.
+Compare when at least one of the files is out the repo, or the entire command is run outside the repo.
 
 ```sh
 $ git diff [<options>] --no-index [--] <path> <path>

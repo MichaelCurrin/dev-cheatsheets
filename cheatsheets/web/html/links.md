@@ -66,6 +66,6 @@ You can do it for internal links, but you may surprise the user.
 
 Rather let then control-click or right-click and open new tab. 
 
-There's a risk they'll navigate away and never come back, but at least you haven't opened a new tab for them unexpectly which can be annoying.
+There's a risk they'll navigate away and never come back, but at least you haven't opened a new tab for them unexpectedly which can be annoying.
 
 If you do use this for external links, add some kind of arrow signifier so they know a new tab will be opened. I can't find a suitable emoji but you can find an icon on FontAwesome.

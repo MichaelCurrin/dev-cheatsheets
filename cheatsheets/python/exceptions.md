@@ -130,7 +130,7 @@ My message
 
 Recommended - use `str(e)` when putting your error inside a string like `"Got error - {str(e))`.
 
-What is avaiable as public attributes and methods:
+What is available as public attributes and methods:
 
 > `args` - The tuple of arguments given to the exception constructor. 
 > 

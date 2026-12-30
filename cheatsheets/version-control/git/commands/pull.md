@@ -46,7 +46,7 @@ If you ever accidentally do run `git pull` when you meant to do `git pull --reba
 
 Then you'll be prompted to for a message. If you leave it blank and save, then the commit will be aborted.
 
-But you might have a files appearing as changed. And you can't do `git pull` again. As you're in an inbetween state.
+But you might have a files appearing as changed. And you can't do `git pull` again. As you're in an in between state.
 
 So do this:
 

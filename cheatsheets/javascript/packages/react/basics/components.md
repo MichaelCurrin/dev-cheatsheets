@@ -79,7 +79,7 @@ You can also set `value` variable as the `input` tag's `value` attribute. So tha
 />
 ```
 
-Setting the value as above does't matter so much when you use `onInput`.
+Setting the value as above doesn't matter so much when you use `onInput`.
 
 If you use `onSubmit` to set the value then you'll find that you actually **cannot** edit the value in the text input because you have fixed it to match a variable. So then you'll want to **remove** the value bit.
 

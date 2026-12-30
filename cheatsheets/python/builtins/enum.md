@@ -34,7 +34,7 @@ class Color(Enum):
     GREEN = auto()
 ```
 
-These wil use 1, 2, etc.
+These will use 1, 2, etc.
 
 ```python
 list(Color)

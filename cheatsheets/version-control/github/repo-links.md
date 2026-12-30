@@ -20,7 +20,7 @@ The NPM package.json actually uses this.
 
 ## Standard
 
-Constrast the above with loading _just_ the README, without the files listed above.
+Contrast the above with loading _just_ the README, without the files listed above.
 
 ```markdown
 [link](/README.md)

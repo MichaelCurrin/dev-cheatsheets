@@ -2,7 +2,7 @@
 
 Some useful or frequently-used flags
 
-Note that some commands work differntly on macOS and Linux.
+Note that some commands work differently on macOS and Linux.
 
 ## Short and long
 

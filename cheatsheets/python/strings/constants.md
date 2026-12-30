@@ -62,7 +62,7 @@ Mix like this:
 
 ## Printable
 
-Numbers, ASCII, puncutation, and whitespace.
+Numbers, ASCII, punctuation, and whitespace.
 
 ```python
 >>> string.printable

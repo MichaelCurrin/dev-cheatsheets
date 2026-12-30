@@ -91,7 +91,7 @@ parseInt("10", 2)
 // 2
 ```
 
-### Parse hexidecimal
+### Parse hexadecimal
 
 ```javascript
 > parseInt("f", 16)
@@ -103,7 +103,7 @@ parseInt("10", 2)
 15
 ```
 
-### Number base 2 sting
+### Number base 2 string
 
 ```javascript
 const myNumber = 10

@@ -63,7 +63,7 @@ Run:
 $ deno run --allow-net index.ts
 ```
 
-View in the browswer:
+View in the browser:
 
 - [http://localhost:8000](http://localhost:8000)
 

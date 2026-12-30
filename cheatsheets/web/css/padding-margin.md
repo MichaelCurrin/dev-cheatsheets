@@ -9,7 +9,7 @@ Use values like `1px`, `1em`, or `1rem`. Or `1.5` of something.
 ```css
 selector {
   padding: 1px;
-  marging: 1px;
+  margin: 1px;
 }
 ```
 

@@ -1,5 +1,5 @@
 # setTimeout
-> Wait a given time in millesecond then perform a function call, using argumemnts
+> Wait a given time in millesecond then perform a function call, using arguments
 
 
 - [setTimeout](https://developer.mozilla.org/en-US/docs/Web/API/setTimeout) in MDN docs.

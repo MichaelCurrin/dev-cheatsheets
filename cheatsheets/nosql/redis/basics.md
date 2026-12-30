@@ -15,7 +15,7 @@ Redis stands for: Remote Dictionary Service.
 
 ## Use cases
 
-Redis is useful for simple data types and structures where persistance of data is not a priority. Such as:
+Redis is useful for simple data types and structures where persistence of data is not a priority. Such as:
 
 - cache (store frequently-accessed data to reduce response time)
 - queue

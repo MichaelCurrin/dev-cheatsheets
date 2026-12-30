@@ -4,7 +4,7 @@
 
 - [Generics](https://www.typescriptlang.org/docs/handbook/2/generics.htm) in the handbook.
  
-As in C# and Java, you can create a component that can work over a variety of types, which makes them resuable.
+As in C# and Java, you can create a component that can work over a variety of types, which makes them reusable.
 
 
 ## Function

@@ -17,7 +17,7 @@ Iterate over a map of keys and values:
 [for k, v in var.map : length(k) + length(v)]
 ```
 
-Iterate of a list, using an optiona index.
+Iterate of a list, using an optional index.
 
 ```terraform
 [for i, v in var.list : "${i} is ${v}"]
@@ -74,7 +74,7 @@ You could get all the names as:
 [for o in var.people : x.name]
 ```
 
-Or the more succint _splat_:
+Or the more succinct _splat_:
 
 ```terraform
 var.people[*].name
