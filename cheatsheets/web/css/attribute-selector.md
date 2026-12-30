@@ -95,7 +95,7 @@ input[type=text] {
 }
 ```
 
-Incease the size of a search input on focus.
+Increase the size of a search input on focus.
 
 ```css
 input[type=text] {

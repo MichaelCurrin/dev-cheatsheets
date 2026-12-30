@@ -1,4 +1,4 @@
-# rysnc
+# rsync
 
 ## Purpose
 

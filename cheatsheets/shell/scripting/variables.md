@@ -35,7 +35,7 @@ Y="$X"
 Y="${X}"
 ```
 
-This can be useful to stop the variable name from being evaulated correctly or looking confusing.
+This can be useful to stop the variable name from being evaluated correctly or looking confusing.
 
 ```sh
 # Compare with "$Xbar" which would reference Xbar variable unexpectedly.

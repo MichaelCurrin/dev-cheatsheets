@@ -120,7 +120,7 @@ lrwxr-xr-x  1 mcurrin  admin  38 13 Oct 13:15 /usr/local/bin/python3 -> ../Cella
 
 ### git and xargs
 
-In git, you might want to loop over your branchs or remotes do clean them up.
+In git, you might want to loop over your branches or remotes do clean them up.
 
 Here, deleting branches with `xargs`.
 

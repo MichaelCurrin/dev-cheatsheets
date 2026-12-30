@@ -63,7 +63,7 @@ You can add the type like for other data types.
 ```python
 d: dict[str, int] = {}
 
-# Resuable type.
+# Reusable type.
 MyType = dict[str, int]
 d: MyType = {}
 ```
@@ -169,7 +169,7 @@ From [Check TypedDict items](https://mypy.readthedocs.io/en/stable/error_code_li
 
 Example based on asking Rix AI for help.
 
-Note that we define as class and use that to either annonate a `dict` or create a class instance, for the same results.
+Note that we define as class and use that to either annotate a `dict` or create a class instance, for the same results.
 
 We validate here that an object has the value types as defined in `Fruit`, and that the value for the `taste` key follows `dict` insdie that matching the structure of `FruitTaste`.
 

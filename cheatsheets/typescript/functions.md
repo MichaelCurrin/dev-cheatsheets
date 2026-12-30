@@ -47,4 +47,4 @@ Note that simply using the last part would be valid:
 { message: string; color: string; label?: string; }
 ```
 
-Although this looks like a case for breaking out a separate type or interface, especially if it is resuable.
+Although this looks like a case for breaking out a separate type or interface, especially if it is reusable.

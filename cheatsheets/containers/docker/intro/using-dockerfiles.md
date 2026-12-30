@@ -83,7 +83,7 @@ This defaults to `~` - that would be `/root`.
 
 ### COPY
 
-There is sometimes a `COPY` commnd to copy a file or folder into the container.
+There is sometimes a `COPY` command to copy a file or folder into the container.
 
 #### Source
 

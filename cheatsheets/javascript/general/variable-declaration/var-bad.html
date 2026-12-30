@@ -191,9 +191,9 @@
 
 <p>Using <code class="language-plaintext highlighter-rouge">var</code> declaration is available to the outer scope and encourages bad practices.</p>
 
-<p>While the <code class="language-plaintext highlighter-rouge">let</code> and <code class="language-plaintext highlighter-rouge">const</code> are only set for their current scope and below and will give an error if you re-declare a variable with <code class="language-plaintext highlighter-rouge">let</code> or const`.</p>
+<p>While the <code class="language-plaintext highlighter-rouge">let</code> and <code class="language-plaintext highlighter-rouge">const</code> are only set for their current scope and below and will give an error if you redeclare a variable with <code class="language-plaintext highlighter-rouge">let</code> or const`.</p>
 
-<h3 id="re-declare">Re-declare</h3>
+<h3 id="redeclare">Redeclare</h3>
 
 <p>This valid.</p>
 
@@ -254,7 +254,7 @@
 <div class="language-javascript highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="kd">var</span> <span class="nx">foo</span> <span class="o">=</span> <span class="dl">"</span><span class="s2">A</span><span class="dl">"</span><span class="p">;</span>
 
 <span class="k">if </span><span class="p">(</span><span class="kc">true</span><span class="p">)</span> <span class="p">{</span>
-  <span class="c1">// Re-declared in the outer scope, overriding `foo` everywhere.</span>
+  <span class="c1">// Redeclared in the outer scope, overriding `foo` everywhere.</span>
   <span class="kd">var</span> <span class="nx">foo</span> <span class="o">=</span> <span class="dl">"</span><span class="s2">B</span><span class="dl">"</span><span class="p">;</span>
   <span class="nx">console</span><span class="p">.</span><span class="nf">log</span><span class="p">(</span><span class="nx">foo</span><span class="p">)</span>
   <span class="c1">// B</span>

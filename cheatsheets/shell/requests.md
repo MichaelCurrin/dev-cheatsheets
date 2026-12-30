@@ -84,7 +84,7 @@ curl 'http://example.com/{foo.html,bar.html}' -O
 ```
 
 
-### POST reuqest
+### POST request
 
 The `-X POST` flag is implied if you add data.
 

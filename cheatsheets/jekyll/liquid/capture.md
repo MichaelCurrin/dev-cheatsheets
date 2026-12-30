@@ -28,7 +28,7 @@ xyz 123
 
 That is fine for most purposes.
 
-Note that if you subsitute in a string, you'll get a multi-line value.
+Note that if you substitute in a string, you'll get a multi-line value.
 
 Like
 

@@ -21,7 +21,7 @@ That will generate a value as `0`, `1`, or `2`.
 
 ## Control flow
 
-Use a condition agains the value. Here if the value is `0` (with a 1 in 3 chance), then the script will exit with a success. Note use of double brackets for maths evaluations to handle `%`.
+Use a condition against the value. Here if the value is `0` (with a 1 in 3 chance), then the script will exit with a success. Note use of double brackets for maths evaluations to handle `%`.
 
 ```sh
 (( $RANDOM % 3 != 0 )) && (echo 'Skipping' ; exit 0)

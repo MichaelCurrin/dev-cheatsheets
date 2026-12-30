@@ -6,7 +6,7 @@
 
 - It works well on sites built around React or Vue. Add it as a step in your build flow and get the benefits.
 - It will improve performance for the initial load for users.
-- Makes SPAs visible to search engine crawlers (such as Google's crawler). As otherwise, crawlers have little or no visibilty of SPA sites as like do not like to render JS and they prefer to process a rendered DOM (from a static site or a server-side loading).
+- Makes SPAs visible to search engine crawlers (such as Google's crawler). As otherwise, crawlers have little or no visibility of SPA sites as like do not like to render JS and they prefer to process a rendered DOM (from a static site or a server-side loading).
 
 See the [Presite repo](https://github.com/egoist/presite) on GitHub for docs, including examples.
 

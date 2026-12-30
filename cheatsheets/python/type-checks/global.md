@@ -82,7 +82,7 @@ VARIABLE: Optional[TYPE] = None
 Or with implied `None` initial value:
 
 ```python
-VARIABLE: Optiona[TYPE]
+VARIABLE: Optional[TYPE]
 ```
 
 Or in Python 3.10 syntax.

@@ -171,7 +171,7 @@ Indenting 4 spaces causes a code block rather than text. That might be unexpecte
 
 </div>
 
-Solve it with spaces removed. And break tags if neeeded.
+Solve it with spaces removed. And break tags if needed.
 
 ```html
 <div>

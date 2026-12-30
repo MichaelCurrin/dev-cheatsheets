@@ -29,7 +29,7 @@ rm $(which deno)
 
 ## Output Grouping
 
-Usig curly braces to group output. I have rarely seen this. 
+Using curly braces to group output. I have rarely seen this.
 
 ```sh
 { EXPRESSION }

@@ -65,7 +65,7 @@ Tips for actions to follow before you run the commands:
 
 - Get your Pull Requests merged or closed on GitHub.
 - Run `git fetch` (or `git pull`) to make sure you are up to date with the remote.
-- Push any in-progress work in case you need to recover a branch from the remote. Alteratively, recover a branch using `git reflog`.
+- Push any in-progress work in case you need to recover a branch from the remote. Alternatively, recover a branch using `git reflog`.
 
 ### Delete branches which are deleted on the remote
 
@@ -135,7 +135,7 @@ This approach doesn't check whether a branch is deleted or not, it just deletes 
 
 A branch might _actually_ be merged on the remote (such as using a PR merge button), but still not be _recognized_ by Git as merged like if there was a **squash** merge (which creates a new commit and so the PR commits do not appear on the main branch).
 
-In that case, modifiy one of the commands above:
+In that case, modify one of the commands above:
 
 - Omit the `--merged` flag in the command.
 - Use `-D` flag to _force_ a delete instead of a warning.

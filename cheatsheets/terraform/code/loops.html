@@ -185,7 +185,7 @@
 <div class="language-terraform highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="p">[</span><span class="nx">for</span> <span class="nx">k</span><span class="p">,</span> <span class="nx">v</span> <span class="nx">in</span> <span class="kd">var</span><span class="p">.</span><span class="nx">map</span> <span class="o">:</span> <span class="nx">length</span><span class="p">(</span><span class="nx">k</span><span class="p">)</span> <span class="o">+</span> <span class="nx">length</span><span class="p">(</span><span class="nx">v</span><span class="p">)]</span>
 </code></pre></div></div>
 
-<p>Iterate of a list, using an optiona index.</p>
+<p>Iterate of a list, using an optional index.</p>
 
 <div class="language-terraform highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="p">[</span><span class="nx">for</span> <span class="nx">i</span><span class="p">,</span> <span class="nx">v</span> <span class="nx">in</span> <span class="kd">var</span><span class="p">.</span><span class="nx">list</span> <span class="o">:</span> <span class="s2">"</span><span class="p">${</span><span class="nx">i</span><span class="p">}</span><span class="s2"> is </span><span class="p">${</span><span class="nx">v</span><span class="p">}</span><span class="s2">"</span><span class="p">]</span>
 </code></pre></div></div>
@@ -234,7 +234,7 @@
 <div class="language-terraform highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="p">[</span><span class="nx">for</span> <span class="nx">o</span> <span class="nx">in</span> <span class="kd">var</span><span class="p">.</span><span class="nx">people</span> <span class="o">:</span> <span class="nx">x</span><span class="p">.</span><span class="nx">name</span><span class="p">]</span>
 </code></pre></div></div>
 
-<p>Or the more succint <em>splat</em>:</p>
+<p>Or the more succinct <em>splat</em>:</p>
 
 <div class="language-terraform highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="kd">var</span><span class="err">.</span><span class="nx">people</span><span class="p">[*]</span><span class="err">.</span><span class="nx">name</span>
 </code></pre></div></div>

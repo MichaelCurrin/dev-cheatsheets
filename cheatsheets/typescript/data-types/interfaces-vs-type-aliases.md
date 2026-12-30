@@ -7,13 +7,13 @@
 - [Interfaces][] cheatsheet.
 
 [Type Aliases]: {% link cheatsheets/typescript/data-types/type-aliases.md %}
-[Inferfaces]: {% link cheatsheets/typescript/data-types/interfaces.md %}
+[Interfaces]: {% link cheatsheets/typescript/data-types/interfaces.md %}
 
 
 ## Resources
 
 - [Types vs Interfaces in TypeScript](https://blog.logrocket.com/types-vs-interfaces-in-typescript/) blog post.
-- [Inferfaces vs Type Aliases](https://www.typescriptlang.org/docs/handbook/2/everyday-types.html#differences-between-type-aliases-and-interfaces) in TS docs.
+- [Interfaces vs Type Aliases](https://www.typescriptlang.org/docs/handbook/2/everyday-types.html#differences-between-type-aliases-and-interfaces) in TS docs.
 
 
 ## Choosing one

@@ -325,7 +325,7 @@
 
 <h3 id="replace-method-vs-replace-all-method">Replace method vs replace all method</h3>
 
-<p>Here using both to replace every occurence, using <code class="language-plaintext highlighter-rouge">replaceAll</code> and a string and then <code class="language-plaintext highlighter-rouge">replace</code> with multiline regex.</p>
+<p>Here using both to replace every occurrence, using <code class="language-plaintext highlighter-rouge">replaceAll</code> and a string and then <code class="language-plaintext highlighter-rouge">replace</code> with multiline regex.</p>
 
 <div class="language-javascript highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="o">&gt;</span> <span class="dl">'</span><span class="s1">ABC ABC ABC</span><span class="dl">'</span><span class="p">.</span><span class="nf">replaceAll</span><span class="p">(</span><span class="dl">'</span><span class="s1">ABC</span><span class="dl">'</span><span class="p">,</span> <span class="dl">"</span><span class="s2">X</span><span class="dl">"</span><span class="p">)</span>
 <span class="dl">'</span><span class="s1">X X X</span><span class="dl">'</span>
@@ -335,9 +335,9 @@
 
 <p>Replace one.</p>
 
-<pre><code class="language-javacript">'ABC ABC ABC'.replace('ABC', "X")
-'X ABC ABC'
-</code></pre>
+<div class="language-javascript highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="dl">'</span><span class="s1">ABC ABC ABC</span><span class="dl">'</span><span class="p">.</span><span class="nf">replace</span><span class="p">(</span><span class="dl">'</span><span class="s1">ABC</span><span class="dl">'</span><span class="p">,</span> <span class="dl">"</span><span class="s2">X</span><span class="dl">"</span><span class="p">)</span>
+<span class="dl">'</span><span class="s1">X ABC ABC</span><span class="dl">'</span>
+</code></pre></div></div>
 
 <h3 id="replace-method">Replace method</h3>
 
@@ -366,7 +366,7 @@
 <span class="c1">// "The quick brown fox jumps over the lazy ferret. If the dog reacted, was it really lazy?"</span>
 </code></pre></div></div>
 
-<p>Regex pattern - replace <strong>all</strong> occurences using global and case-insensitive flags.</p>
+<p>Regex pattern - replace <strong>all</strong> occurrences using global and case-insensitive flags.</p>
 
 <div class="language-javascript highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="kd">const</span> <span class="nx">pattern</span> <span class="o">=</span> <span class="sr">/Dog/gi</span><span class="p">;</span>
 <span class="kd">const</span> <span class="nx">text</span> <span class="o">=</span> <span class="dl">'</span><span class="s1">The quick brown fox jumps over the lazy dog. If the dog reacted, was it really lazy?</span><span class="dl">'</span><span class="p">;</span>
@@ -391,7 +391,7 @@
 
 <p>Note that as per linked docs, this only replaces <strong>all</strong> occurrences for a string pattern.</p>
 
-<p>While if you use a <strong>regex</strong> pattern, it will still only replace the <strong>one</strong> occurence unless you use <code class="language-plaintext highlighter-rouge">g</code> flag as before. Which is annoying. So for regex you might as well use the place <code class="language-plaintext highlighter-rouge">.replace</code>.</p>
+<p>While if you use a <strong>regex</strong> pattern, it will still only replace the <strong>one</strong> occurrence unless you use <code class="language-plaintext highlighter-rouge">g</code> flag as before. Which is annoying. So for regex you might as well use the place <code class="language-plaintext highlighter-rouge">.replace</code>.</p>
 
 <p>This is a newer method so not supported on all browsers - see <a href="https://caniuse.com/mdn-javascript_builtins_string_replaceall">Can I Use?</a> page.</p>
 
@@ -406,7 +406,7 @@
 <span class="c1">// "The quick brown fox jumps over the lazy monkey. If the monkey reacted, was it really lazy?"</span>
 </code></pre></div></div>
 
-<p>Regex pattern - global flag still requird to replace all.</p>
+<p>Regex pattern - global flag still required to replace all.</p>
 
 <div class="language-javascript highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="kd">const</span> <span class="nx">text</span> <span class="o">=</span> <span class="dl">'</span><span class="s1">The quick brown fox jumps over the lazy dog. If the dog reacted, was it really lazy?</span><span class="dl">'</span><span class="p">;</span>
 

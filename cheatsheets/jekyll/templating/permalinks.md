@@ -92,7 +92,7 @@ permalink: /:categories/:year/:month/:day/:title:output_ext
 
 ### Built-in patterns
 
-Use one of tbe built-in permalink patterns which are short and readable.
+Use one of the built-in permalink patterns which are short and readable.
 
 Example usage:
 

@@ -61,7 +61,7 @@ See more specific examples below.
 
 ### String
 
-Chracters of a string.
+Characters of a string.
 
 ```python
 for c in "abc":

@@ -187,7 +187,7 @@
 
 <h2 id="control-flow">Control flow</h2>
 
-<p>Use a condition agains the value. Here if the value is <code class="language-plaintext highlighter-rouge">0</code> (with a 1 in 3 chance), then the script will exit with a success. Note use of double brackets for maths evaluations to handle <code class="language-plaintext highlighter-rouge">%</code>.</p>
+<p>Use a condition against the value. Here if the value is <code class="language-plaintext highlighter-rouge">0</code> (with a 1 in 3 chance), then the script will exit with a success. Note use of double brackets for maths evaluations to handle <code class="language-plaintext highlighter-rouge">%</code>.</p>
 
 <div class="language-sh highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="o">((</span> <span class="nv">$RANDOM</span> % 3 <span class="o">!=</span> 0 <span class="o">))</span> <span class="o">&amp;&amp;</span> <span class="o">(</span><span class="nb">echo</span> <span class="s1">'Skipping'</span> <span class="p">;</span> <span class="nb">exit </span>0<span class="o">)</span>
 

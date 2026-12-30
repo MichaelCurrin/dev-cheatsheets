@@ -56,7 +56,7 @@ $ git stash drop 1
 
 ### Apply
 
-Then view and apply the stash which was at `2` and which is now shifed to be at `1`.
+Then view and apply the stash which was at `2` and which is now shifted to be at `1`.
 
 ```sh
 $ git apply 1

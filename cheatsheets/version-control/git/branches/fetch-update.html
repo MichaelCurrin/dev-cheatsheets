@@ -208,7 +208,7 @@
 
 <p>If you do a shallow clone, you’ll only be able to fetch the default branch and can’t checkout other branches on the remote.</p>
 
-<p>This fixes it. I tested this successfuly after reading this <a href="https://stackoverflow.com/questions/23708231/git-shallow-clone-clone-depth-misses-remote-branches">SO</a> thread.</p>
+<p>This fixes it. I tested this successfully after reading this <a href="https://stackoverflow.com/questions/23708231/git-shallow-clone-clone-depth-misses-remote-branches">SO</a> thread.</p>
 
 <div class="language-sh highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="nv">$ </span>git remote set-branches origin <span class="s1">'*'</span>
 <span class="nv">$ </span>git fetch <span class="nt">-v</span>

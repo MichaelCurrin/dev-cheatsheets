@@ -12,9 +12,9 @@ See help on the [go get][] subcommand.
 $ go get GITHUB_INSTALL_REF
 ```
 
-Tht will install the package to your `GOBIN`.
+The will install the package to your `GOBIN`.
 
-It will alos update `go.mod` and `go.sum` to reflect - usin `go install` will **not** do that.
+It will also update `go.mod` and `go.sum` to reflect - using `go install` will **not** do that.
 
 e.g.
 

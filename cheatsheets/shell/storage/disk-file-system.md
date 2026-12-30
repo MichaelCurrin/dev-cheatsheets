@@ -11,7 +11,7 @@ SYNOPSIS
 
 See `man df`.
 
-Shows storage on disk by mount point (partions, hard drives, external media) and shows a percent usage. This can give a wider picture than `du` command.
+Shows storage on disk by mount point (partitions, hard drives, external media) and shows a percent usage. This can give a wider picture than `du` command.
 
 See [answer](https://unix.stackexchange.com/questions/64815/how-to-print-the-percentage-of-disk-use-from-df-hl/64840) on Unix Stack Exchange site.
 

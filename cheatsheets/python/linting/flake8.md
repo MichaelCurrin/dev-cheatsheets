@@ -158,7 +158,7 @@ per-file-ignores =
 
 ## F-string format checking
 
-If you have a f-string subsitution but no `f` prefix, you can detect that. But you need a plugin and a flag.
+If you have a f-string substitution but no `f` prefix, you can detect that. But you need a plugin and a flag.
 
 - [MichaelKim0407/flake8-use-fstring](https://github.com/MichaelKim0407/flake8-use-fstring)
 
@@ -170,7 +170,7 @@ pip install flake8-use-fstring
 flake8 --enable-extensions=FS003
 ```
 
-Note that is aggressive - detecting strings which don't have variable subsitution but have a pair of `{}`. You can ignore the rule for that line. Or you can make it a raw string, such as for regex.
+Note that is aggressive - detecting strings which don't have variable substitution but have a pair of `{}`. You can ignore the rule for that line. Or you can make it a raw string, such as for regex.
 
 ### Other formats
 

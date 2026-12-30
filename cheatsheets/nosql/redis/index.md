@@ -1,6 +1,6 @@
 # Redis
 
-A in-memory data structure store, known for high performance as a database, cache, and message broker. It can handel complex data types and large volumes at a speed and with reliability.
+A in-memory data structure store, known for high performance as a database, cache, and message broker. It can handle complex data types and large volumes at a speed and with reliability.
 
 
 ## Related
@@ -48,7 +48,7 @@ Needs:
 
 - Scaling - storage capacity and processing can grow.
 - High availability - always available even if some servers have issues.
-- Partition tolerance - if the network is partioned, and some are disconnected, Redis must still work.
+- Partition tolerance - if the network is partitioned, and some are disconnected, Redis must still work.
 
 Solutions:
 
@@ -96,6 +96,6 @@ Provides monitoring and failover for your Redis instances.
 
 Protect unauthorized data access and manipulation.
 
-- Authentication - use strong authentication mechanims so only autherized applications and user have access.
+- Authentication - use strong authentication mechanisms so only authorized applications and user have access.
 - Use TLS for data transfer between Redis and client apps.
 - Network security - Apply firewalls to limit IP access and monitor network traffic.

@@ -48,9 +48,9 @@ e.g.
 
 ## Replace text in text
 
-### Replace first occurence only
+### Replace first occurrence only
 
-Replace the **first** occurence, not a global replace.
+Replace the **first** occurrence, not a global replace.
 
 Pass first param as a string, not regex.
 
@@ -66,7 +66,7 @@ Or pass regex, but without `g`:
 'CAA'
 ```
 
-### Replace all occurences
+### Replace all occurrences
 
 A newer method added to JS:
 
@@ -152,7 +152,7 @@ See [Template literals](https://developer.mozilla.org/en-US/docs/Web/JavaScript/
 
 ## Split
 
-### Split by delimeter
+### Split by delimiter
 
 ```javascript
 'abc def ghi'.split(' ')

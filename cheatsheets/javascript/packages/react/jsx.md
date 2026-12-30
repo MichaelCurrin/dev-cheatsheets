@@ -159,7 +159,7 @@ You can optionally use the brackets. It doesn't change the result but allows you
     </div>
     ```
 - Compiled JS equivalent:
-    ```javasript
+    ```javascript
     function Greeting() {
       return React.createElement(
         "div",

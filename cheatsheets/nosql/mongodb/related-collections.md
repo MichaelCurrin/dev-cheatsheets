@@ -38,7 +38,7 @@ Get a post for a specific user.
 db.posts.find({ "author": 1})
 ```
 
-Find comments for a specifc user, returning comments data only for a post:
+Find comments for a specific user, returning comments data only for a post:
 
 ```javascript
 db.posts.find(

@@ -1,6 +1,6 @@
 # Code
 
-## Enviroment variables
+## Environment variables
 
 ```typescript
 const env = Deno.env.toObject()

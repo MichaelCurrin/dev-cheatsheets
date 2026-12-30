@@ -240,7 +240,7 @@ baz'</span> | xargs git branch <span class="nt">-D</span>
 <ul>
   <li>Get your Pull Requests merged or closed on GitHub.</li>
   <li>Run <code class="language-plaintext highlighter-rouge">git fetch</code> (or <code class="language-plaintext highlighter-rouge">git pull</code>) to make sure you are up to date with the remote.</li>
-  <li>Push any in-progress work in case you need to recover a branch from the remote. Alteratively, recover a branch using <code class="language-plaintext highlighter-rouge">git reflog</code>.</li>
+  <li>Push any in-progress work in case you need to recover a branch from the remote. Alternatively, recover a branch using <code class="language-plaintext highlighter-rouge">git reflog</code>.</li>
 </ul>
 
 <h3 id="delete-branches-which-are-deleted-on-the-remote">Delete branches which are deleted on the remote</h3>
@@ -307,7 +307,7 @@ Deleted branch bar (was bd31cf305).
 
 <p>A branch might <em>actually</em> be merged on the remote (such as using a PR merge button), but still not be <em>recognized</em> by Git as merged like if there was a <strong>squash</strong> merge (which creates a new commit and so the PR commits do not appear on the main branch).</p>
 
-<p>In that case, modifiy one of the commands above:</p>
+<p>In that case, modify one of the commands above:</p>
 
 <ul>
   <li>Omit the <code class="language-plaintext highlighter-rouge">--merged</code> flag in the command.</li>

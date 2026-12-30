@@ -42,7 +42,7 @@ JS has no `sum` function (like in Python), but you can make your own, using `red
 
 ### Syntax
 
-All of thes functions passed to `reduce` are valid.
+All of these functions passed to `reduce` are valid.
 
 ```javascript
 myArray.reduce((accumulator, currentValue) => { ... } )
@@ -85,7 +85,7 @@ myArray.reduce(add)
 
 ### Anonymous function
 
-We we add numbers in an array, by using an anonymous fucntion. You can use `x` for accumulator and `y` for the current value.
+We we add numbers in an array, by using an anonymous function. You can use `x` for accumulator and `y` for the current value.
 
 ```javascript
 const myArray = [1, 2, 3, 4];

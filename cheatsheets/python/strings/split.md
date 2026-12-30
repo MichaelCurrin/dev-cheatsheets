@@ -31,7 +31,7 @@ e.g.
 ```
 
 
-## Split by delimeter
+## Split by delimiter
 
 ### Simple
 

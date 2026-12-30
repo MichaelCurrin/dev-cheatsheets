@@ -38,7 +38,7 @@ Follow this when setting up a React app.
       
 ### Identify where the state should live
 
-Now wee need to identify which component mutates, or owns, the state we decided on in the previous step.
+Now we need to identify which component mutates, or owns, the state we decided on in the previous step.
 
 Note that state changes are _internal_ to a component and we use `props` to change a component from the outside.
 

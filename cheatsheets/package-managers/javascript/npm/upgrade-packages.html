@@ -251,7 +251,7 @@
 
 <p>Install the latest versions of all packages, by recreating the lock file from scratch.</p>
 
-<p>This is more aggresive than using the update steps above - you’ll lose locks at all levels.</p>
+<p>This is more aggressive than using the update steps above - you’ll lose locks at all levels.</p>
 
 <p>Packages will still be limited by restrictions in <code class="language-plaintext highlighter-rouge">package.json</code> though, so this is relatively safe.</p>
 
@@ -323,7 +323,7 @@ npm update
 
 <p>This will upgrade the package, but it will not upgrade it to a point where peer dependencies are broken.</p>
 
-<p>This will follow any existng any bounds for the package (such as <code class="language-plaintext highlighter-rouge">^1.0.0</code>).</p>
+<p>This will follow any existing any bounds for the package (such as <code class="language-plaintext highlighter-rouge">^1.0.0</code>).</p>
 
 <p>But it will still honor other packages which have a peer dependency on certain versions of this package. In one case, I actually ended up downgrading from Vue 3 to Vue 2 instead of getting the latest Vue 3, because of another dependency needing Vue 2.</p>
 

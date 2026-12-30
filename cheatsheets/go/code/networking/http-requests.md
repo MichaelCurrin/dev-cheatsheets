@@ -120,7 +120,7 @@ $ go run main.go
 
 If you want to work with the data in the response, you'll need to add a struct for the response type. Note `JSON` is the attribute here because HTTPBin returns `"json"` as a key with an object in it.
 
-Recommended - use [JSON to Go](https://mholt.github.io/json-to-go/) to generat the struct from sample JSON.
+Recommended - use [JSON to Go](https://mholt.github.io/json-to-go/) to generate the struct from sample JSON.
 
 ```go
 package main

@@ -50,7 +50,7 @@ const myBazz = {
 foo(myBazz)
 ```
 
-We can tidy that up making a type or interface to define the structure of the input object. Especially useful if you want to use the type or interface elswhere.
+We can tidy that up making a type or interface to define the structure of the input object. Especially useful if you want to use the type or interface elsewhere.
 
 ```typescript
 interface IFoo {
@@ -119,7 +119,7 @@ function foo(repo: Repo, pkgName: string, logoName: string?, logoColor: string?)
 }
 ```
 
-To use named params or single object can improve readibility, especially for a lot of params.
+To use named params or single object can improve readability, especially for a lot of params.
 
 You could also just create more high-level types. 
 

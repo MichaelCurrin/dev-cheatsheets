@@ -87,7 +87,7 @@ I don't see the benefit to the absolute URL.
 
 ## How it works
 
-The code is `public/index.html` looks like this, before subsitution.
+The code is `public/index.html` looks like this, before substitution.
 
 ```HTML
 <link rel="icon" href="%PUBLIC_URL%/favicon.ico" />

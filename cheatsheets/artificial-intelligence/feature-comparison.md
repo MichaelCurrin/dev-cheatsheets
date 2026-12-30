@@ -99,7 +99,7 @@ You can customize what the voice sounds like in the settings.
 
 They also have multilingual support in voice mode, if you want to try asking for tips on learning a language or just start a conversation in another language.
 
-I found Copilot worked great on Chrome desktop or the mobile app, but gave an error everytime I started voice mode on Firefox.
+I found Copilot worked great on Chrome desktop or the mobile app, but gave an error every time I started voice mode on Firefox.
 
 ### AI image generation
 
@@ -195,7 +195,7 @@ I had to ask for the code directly.
 give me the code
 ```
 
-Alternativly you can update _Settings_ to always output code.
+Alternatively you can update _Settings_ to always output code.
 
 <img width="491" alt="image" src="https://github.com/user-attachments/assets/e6e00f88-ebfa-41fb-9768-82e24c285216" />
 

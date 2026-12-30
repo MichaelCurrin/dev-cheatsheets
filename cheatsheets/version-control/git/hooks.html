@@ -221,7 +221,7 @@
   <li><a href="https://github.com/microsoft/vscode/issues/30562">Git: Support editing the commit message in a text editor</a> for VS Code. Open issue.</li>
 </ul>
 
-<p>Note that VS Code does follow the <a href="https://github.com/MichaelCurrin/learn-to-code/blob/master/en/topics/version_control/Git/configure/commit_message_template.md">commit template</a> file though - this can be useful for a branch description or ticket number. Unfortunately writing to this file at the <em>commit</em> step is too late, as the template will have already been used in the hook. You could run a script every second to update the template file so it is always ready when you commit in the VS Code UI (which picks that up every few seconds) - that is just a lot of noise and processing to run it continously.</p>
+<p>Note that VS Code does follow the <a href="https://github.com/MichaelCurrin/learn-to-code/blob/master/en/topics/version_control/Git/configure/commit_message_template.md">commit template</a> file though - this can be useful for a branch description or ticket number. Unfortunately writing to this file at the <em>commit</em> step is too late, as the template will have already been used in the hook. You could run a script every second to update the template file so it is always ready when you commit in the VS Code UI (which picks that up every few seconds) - that is just a lot of noise and processing to run it continuously.</p>
 
 <h2 id="setting-up-hooks">Setting up hooks</h2>
 
@@ -245,7 +245,7 @@
 
 <h3 id="add-symlink">Add symlink</h3>
 
-<p>An alternative which keeps the Git hooks in sync with the file in version control, so you never have to remmeber to copy after a change.</p>
+<p>An alternative which keeps the Git hooks in sync with the file in version control, so you never have to remember to copy after a change.</p>
 
 <p>We’ll get this in <code class="language-plaintext highlighter-rouge">.git/hooks</code>, when viewed with <code class="language-plaintext highlighter-rouge">ls -l</code>.</p>
 

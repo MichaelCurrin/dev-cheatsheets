@@ -318,7 +318,7 @@ world
 
 <h4 id="using-escaped-newline-character">Using escaped newline character</h4>
 
-<p>You can also use <code class="language-plaintext highlighter-rouge">\n</code> for a newline. But you need to use <code class="language-plaintext highlighter-rouge">-e</code> flag to evaulate newlines (need in Bash but ZSH doesn’t need the flag).</p>
+<p>You can also use <code class="language-plaintext highlighter-rouge">\n</code> for a newline. But you need to use <code class="language-plaintext highlighter-rouge">-e</code> flag to evaluate newlines (need in Bash but ZSH doesn’t need the flag).</p>
 
 <div class="language-sh highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="nv">X</span><span class="o">=</span><span class="s2">"A</span><span class="se">\n</span><span class="s2">B</span><span class="se">\n</span><span class="s2">C"</span>
 <span class="nb">echo</span> <span class="nt">-e</span> <span class="s2">"</span><span class="nv">$X</span><span class="s2">"</span>
@@ -466,7 +466,7 @@ echo "With \"escaped single\" quotes"
 
 <p>Note you can use anything, but <code class="language-plaintext highlighter-rouge">EOF</code> is the common term to start and end the shell heredoc.</p>
 
-<p>The last occurence should be on a line of its own, without indentation and without characters after it.</p>
+<p>The last occurrence should be on a line of its own, without indentation and without characters after it.</p>
 
 <p>In one situation, I found <code class="language-plaintext highlighter-rouge">EOF)</code> as the last line was actually valid in my shell, but in a CI flow I got a linting error.</p>
 
@@ -524,7 +524,7 @@ Unquoted
 
 <p>Note double quotes on <code class="language-plaintext highlighter-rouge">echo</code> to keep newlines.</p>
 
-<p>Example - note escaped backticks to prevent executation.</p>
+<p>Example - note escaped backticks to prevent execution.</p>
 
 <div class="language-sh highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="nb">cat</span> <span class="o">&lt;&lt;</span> <span class="no">EOF</span><span class="sh"> &gt; README.md
 ## My heading
@@ -660,7 +660,7 @@ Line 2
 
 <h4 id="javascript">JavaScript</h4>
 
-<p>In JavaScript, you would do use backticks. This will evaulate expressions though.</p>
+<p>In JavaScript, you would do use backticks. This will evaluate expressions though.</p>
 
 <ul>
   <li><code class="language-plaintext highlighter-rouge">index.js</code> for JavaScript.

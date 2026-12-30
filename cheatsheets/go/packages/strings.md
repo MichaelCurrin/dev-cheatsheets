@@ -14,7 +14,7 @@
 String processing and manipulation.
 
 - Searching
-- Manipulation - replacment, splitting, joining
+- Manipulation - replacement, splitting, joining
 - Mapping - string content transformation
 - Builder - efficient string construction
 

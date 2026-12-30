@@ -5,7 +5,7 @@ $ kubectl get services
 $ kubectl get svc
 ```
 
-Sample ouput:
+Sample output:
 
 ```
 NAME                    TYPE           CLUSTER-IP       EXTERNAL-IP            PORT(S)                      AGE

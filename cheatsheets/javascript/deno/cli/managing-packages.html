@@ -238,7 +238,7 @@ https://dev.jspm.io/react (168B)
 <div class="language-sh highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="nv">$ </span>deno cache index.ts
 </code></pre></div></div>
 
-<p>Subsequent runs of that will <strong>not</strong> upgrade dependecies. Unless you follow the <a href="#upgrade-packagse">Upgrade packages</a> section below.</p>
+<p>Subsequent runs of that will <strong>not</strong> upgrade dependencies. Unless you follow the <a href="#upgrade-packagse">Upgrade packages</a> section below.</p>
 
 <h2 id="upgrade-packages">Upgrade packages</h2>
 
@@ -321,7 +321,7 @@ https://dev.jspm.io/react (168B)
 
 <p>If you already lock versions, then upgrading them with <code class="language-plaintext highlighter-rouge">--reload</code> as above may not actually change anything. Even the subdependencies I think would not change, because a release of <code class="language-plaintext highlighter-rouge">1.2.3</code> should also (hopefully) lock external packages with versions.</p>
 
-<p>Though, if the external package only locks within a <strong>range</strong> like <code class="language-plaintext highlighter-rouge">^3.4.5</code> in NPM, then if you use the upgrade command then you’ll keep your direct dependenices frozen by version numbers but allow floating subdependencies to be upgraded.</p>
+<p>Though, if the external package only locks within a <strong>range</strong> like <code class="language-plaintext highlighter-rouge">^3.4.5</code> in NPM, then if you use the upgrade command then you’ll keep your direct dependencies frozen by version numbers but allow floating subdependencies to be upgraded.</p>
 
 <p>This upgrade command could be used in conjunction with the lockfile I guess.</p>
 

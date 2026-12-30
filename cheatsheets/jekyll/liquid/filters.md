@@ -55,7 +55,7 @@ e.g. `foo` with value `{"a" => 1, "b" => 2 }`
 
 ### inspect
 
-Show the value of a variable or expression as an object. This is useful for debugging, especially if a value is hard to find because it is nil or an empty string, this will make it explicity. It will also make sure an array gets rendered as an array and not just space-separated values.
+Show the value of a variable or expression as an object. This is useful for debugging, especially if a value is hard to find because it is nil or an empty string, this will make it explicitly. It will also make sure an array gets rendered as an array and not just space-separated values.
 
 ```
 inspect
@@ -162,7 +162,7 @@ Do a slice ignoring the last item.
 {% endfor %}
 ```
 
-Similar to `pop` except `offet` preserves the original value.
+Similar to `pop` except `offset` preserves the original value.
 
 ```liquid
 {% assign foo = bar | pop %}

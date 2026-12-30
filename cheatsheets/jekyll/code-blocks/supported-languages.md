@@ -21,7 +21,7 @@ This is similar but easier to read:
 - [Syntax Highlighting Supported languages](https://github.com/HappenApps/Quiver/wiki/Syntax-Highlighting-Supported-Languages)
 
 
-## Rogue highlighter
+## Rouge highlighter
 
 Used for GitHub Pages
 

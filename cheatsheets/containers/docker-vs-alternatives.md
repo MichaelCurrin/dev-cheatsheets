@@ -10,7 +10,7 @@ See [Docker Desktop License Agreement](https://docs.docker.com/subscription/desk
 
 So for business use, Podman and Colima are good alternatives. They also have other benefits.
 
-## Comparision
+## Comparison
 
 | Feature | **Docker** | **Podman** | **Colima** |
 | :--- | :--- | :--- | :--- |

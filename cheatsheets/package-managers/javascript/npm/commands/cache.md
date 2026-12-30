@@ -20,7 +20,7 @@ The clean command CLI and docs you to not use this unless you know what you are 
 
 ### Docker use
 
-This command is ueful for making a Docker image smaller, as the cache is not needed for running.
+This command is useful for making a Docker image smaller, as the cache is not needed for running.
 
 I found this was recommended for Docker use. These are done as a single `RUN` step so it becomes one layer, which improves performance on rebuilding an image.
 

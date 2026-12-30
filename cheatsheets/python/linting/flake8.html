@@ -332,7 +332,7 @@ W606 	‘async’ and ‘await’ are reserved keywords starting with Python 3.7
 
 <h2 id="f-string-format-checking">F-string format checking</h2>
 
-<p>If you have a f-string subsitution but no <code class="language-plaintext highlighter-rouge">f</code> prefix, you can detect that. But you need a plugin and a flag.</p>
+<p>If you have a f-string substitution but no <code class="language-plaintext highlighter-rouge">f</code> prefix, you can detect that. But you need a plugin and a flag.</p>
 
 <ul>
   <li><a href="https://github.com/MichaelKim0407/flake8-use-fstring">MichaelKim0407/flake8-use-fstring</a></li>
@@ -344,7 +344,7 @@ W606 	‘async’ and ‘await’ are reserved keywords starting with Python 3.7
 <div class="language-sh highlighter-rouge"><div class="highlight"><pre class="highlight"><code>flake8 <span class="nt">--enable-extensions</span><span class="o">=</span>FS003
 </code></pre></div></div>
 
-<p>Note that is aggressive - detecting strings which don’t have variable subsitution but have a pair of <code class="language-plaintext highlighter-rouge">{}</code>. You can ignore the rule for that line. Or you can make it a raw string, such as for regex.</p>
+<p>Note that is aggressive - detecting strings which don’t have variable substitution but have a pair of <code class="language-plaintext highlighter-rouge">{}</code>. You can ignore the rule for that line. Or you can make it a raw string, such as for regex.</p>
 
 <h3 id="other-formats">Other formats</h3>
 

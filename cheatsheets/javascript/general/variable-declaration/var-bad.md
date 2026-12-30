@@ -10,9 +10,9 @@ To support older browsers that don't understand `let` and `const`, you can use t
 
 Using `var` declaration is available to the outer scope and encourages bad practices.
 
-While the `let` and `const` are only set for their current scope and below and will give an error if you re-declare a variable with `let` or const`.
+While the `let` and `const` are only set for their current scope and below and will give an error if you redeclare a variable with `let` or const`.
 
-### Re-declare
+### Redeclare
 
 This valid.
 
@@ -80,7 +80,7 @@ Here is an example of why `var` is not recommended. Here, two `var` declarations
 var foo = "A";
 
 if (true) {
-  // Re-declared in the outer scope, overriding `foo` everywhere.
+  // Redeclared in the outer scope, overriding `foo` everywhere.
   var foo = "B";
   console.log(foo)
   // B

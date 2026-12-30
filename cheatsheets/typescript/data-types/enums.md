@@ -2,7 +2,7 @@
 
 See the [Enum](https://www.typescriptlang.org/docs/handbook/enums.html) section in the TS docs. This can get complicated for dynamic lookup. 
 
-There are 3 types of enum - numeric, string and heterogenous.
+There are 3 types of enum - numeric, string and heterogeneous.
 
 Note - I couldn't get an `enum` to export from a `.d.ts` file, but it works fine in `.ts` file.
 
@@ -189,7 +189,7 @@ Object.keys(StrangerThings)
 ```
 
 
-## Heterogenous enum
+## Heterogeneous enum
 
 ```typescript
 enum StrangerThings {

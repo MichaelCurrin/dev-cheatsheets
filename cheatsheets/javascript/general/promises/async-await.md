@@ -48,7 +48,7 @@ foo()
 
 ## Top-level code vs functions
 
-In older version of Node, you could not use `await` in the main body - you must use a wrapping async fucntion.
+In older version of Node, you could not use `await` in the main body - you must use a wrapping async function.
 
 From around end of 2020 this is not a restriction in Node. Note that Deno does not have this restriction either.
 

@@ -45,7 +45,7 @@ $ ls -l
 
 ### Use realpath
 
-Get the absolute path. Use on a normal object but especially useful for evaluatin where a symlink points to.
+Get the absolute path. Use on a normal object but especially useful for evaluating where a symlink points to.
 
 ```sh
 $ realpath PATH

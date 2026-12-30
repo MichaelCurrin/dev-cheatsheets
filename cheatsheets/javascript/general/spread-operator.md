@@ -83,7 +83,7 @@ const [a, b, ...c] = myArray
 [ 'efg' ]
 ```
 
-If you don't care about the other values of the aray.
+If you don't care about the other values of the array.
 
 Here dropping the third element.
 

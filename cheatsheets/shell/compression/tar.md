@@ -8,7 +8,7 @@ Unpack a "tarball" file:
 tar xzvf my-file.tar.gz
 ```
 
-This is what you'll see in most usage instructions or tutorials to unzip a dowloaded file, though the order of flags must be different.
+This is what you'll see in most usage instructions or tutorials to unzip a downloaded file, though the order of flags must be different.
 
 
 ## About

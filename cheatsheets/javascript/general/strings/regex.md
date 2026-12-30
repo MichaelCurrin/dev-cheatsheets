@@ -164,7 +164,7 @@ const result = patt.test(str);
 
 ### Replace method vs replace all method
 
-Here using both to replace every occurence, using `replaceAll` and a string and then `replace` with multiline regex.
+Here using both to replace every occurrence, using `replaceAll` and a string and then `replace` with multiline regex.
 
 ```javascript
 > 'ABC ABC ABC'.replaceAll('ABC', "X")
@@ -175,7 +175,7 @@ Here using both to replace every occurence, using `replaceAll` and a string and 
 
 Replace one.
 
-```javacript
+```javascript
 'ABC ABC ABC'.replace('ABC', "X")
 'X ABC ABC'
 ```
@@ -209,7 +209,7 @@ text.replace(pattern, 'ferret')
 // "The quick brown fox jumps over the lazy ferret. If the dog reacted, was it really lazy?"
 ```
 
-Regex pattern - replace **all** occurences using global and case-insensitive flags.
+Regex pattern - replace **all** occurrences using global and case-insensitive flags.
 
 ```javascript
 const pattern = /Dog/gi;
@@ -234,7 +234,7 @@ str.replaceAll(regexp|substr, newSubstr|function)
 
 Note that as per linked docs, this only replaces **all** occurrences for a string pattern.
 
-While if you use a **regex** pattern, it will still only replace the **one** occurence unless you use `g` flag as before. Which is annoying. So for regex you might as well use the place `.replace`.
+While if you use a **regex** pattern, it will still only replace the **one** occurrence unless you use `g` flag as before. Which is annoying. So for regex you might as well use the place `.replace`.
 
 This is a newer method so not supported on all browsers - see [Can I Use?](https://caniuse.com/mdn-javascript_builtins_string_replaceall) page.
 
@@ -250,7 +250,7 @@ text.replaceAll('dog', 'monkey'));
 // "The quick brown fox jumps over the lazy monkey. If the monkey reacted, was it really lazy?"
 ```
 
-Regex pattern - global flag still requird to replace all.
+Regex pattern - global flag still required to replace all.
 
 ```javascript
 const text = 'The quick brown fox jumps over the lazy dog. If the dog reacted, was it really lazy?';

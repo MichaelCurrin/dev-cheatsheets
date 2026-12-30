@@ -60,7 +60,7 @@ unicode_utf8_str = 'Σ'
 ```
 
 
-## Size of numeric tpyes
+## Size of numeric types
 
 Copied from: [tutorial](https://www.digitalocean.com/community/tutorials/understanding-data-types-in-go).
 

@@ -288,7 +288,7 @@
 
 <p>Using <code class="language-plaintext highlighter-rouge">UPDATE</code>, <code class="language-plaintext highlighter-rouge">FROM</code> and <code class="language-plaintext highlighter-rouge">WHERE</code>. Here we update table using a search against the same table with an alias.</p>
 
-<p>This works becaues using <code class="language-plaintext highlighter-rouge">FROM</code> and <code class="language-plaintext highlighter-rouge">WHERE</code> is like doing <code class="language-plaintext highlighter-rouge">FROM</code> and <code class="language-plaintext highlighter-rouge">INNER JOIN</code> - which works for both update or select.</p>
+<p>This works because using <code class="language-plaintext highlighter-rouge">FROM</code> and <code class="language-plaintext highlighter-rouge">WHERE</code> is like doing <code class="language-plaintext highlighter-rouge">FROM</code> and <code class="language-plaintext highlighter-rouge">INNER JOIN</code> - which works for both update or select.</p>
 
 <p>It doesn’t matter that the <code class="language-plaintext highlighter-rouge">customer</code> name on the inside doesn’t have an alias.</p>
 
@@ -340,7 +340,7 @@
 <div class="language-sql highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="k">UPDATE</span> <span class="n">registered</span> <span class="o">=</span> <span class="k">FALSE</span>
 <span class="k">FROM</span> <span class="n">customers</span>
 <span class="n">RETURNING</span> <span class="n">id</span>
-<span class="c1">-- RETURING *</span>
+<span class="c1">-- RETURNING *</span>
 </code></pre></div></div>
 
         

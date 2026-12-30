@@ -44,7 +44,7 @@ The first step is to make `add-apt-repository` available on Debian but it should
 
 PS. You do _not_ need to add run `sudo apt update`.
 
-Now list all versions you can now install with this command, including `2.38` now at the top in this exmaple:
+Now list all versions you can now install with this command, including `2.38` now at the top in this example:
 
 ```console
 $ sudo apt list git -a
