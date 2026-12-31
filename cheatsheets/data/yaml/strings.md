@@ -195,6 +195,8 @@ There are a few characters to modify how a block scalar is handled. See sections
 
 Or see [yaml-multiline.info](https://yaml-multiline.info/) for more info and an updating demo.
 
+Or paste your YAML in this [YAML formatter](https://aarrange.com/yaml-formatter) and open the JSON tab to see the string with its newlines as `\n`.
+
 Quick reference:
 
 - Block Scalar Style
