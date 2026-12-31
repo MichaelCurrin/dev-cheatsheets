@@ -45,7 +45,15 @@ my_string: 'Hello "world"'
 my_string: "Hello \"world\""
 ```
 
-Single quotes works the same.
+Escape single quotes with any of:
+
+```yaml
+my_string: Hello 'world'
+my_string: "Hello 'world'"
+my_string: 'Hello ''world'''
+```
+
+Inside single quotes, repeat the quote. A backslash does not escape it there.
 
 ### Scalar limitations
 
