@@ -208,7 +208,14 @@
 <span class="na">my_string</span><span class="pi">:</span> <span class="s2">"</span><span class="s">Hello</span><span class="nv"> </span><span class="se">\"</span><span class="s">world</span><span class="se">\"</span><span class="s">"</span>
 </code></pre></div></div>
 
-<p>Single quotes works the same.</p>
+<p>Escape single quotes with any of:</p>
+
+<div class="language-yaml highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="na">my_string</span><span class="pi">:</span> <span class="s">Hello 'world'</span>
+<span class="na">my_string</span><span class="pi">:</span> <span class="s2">"</span><span class="s">Hello</span><span class="nv"> </span><span class="s">'world'"</span>
+<span class="na">my_string</span><span class="pi">:</span> <span class="s1">'</span><span class="s">Hello</span><span class="nv"> </span><span class="s">'</span><span class="s1">'</span><span class="s">world'</span><span class="s1">'</span><span class="s">'</span>
+</code></pre></div></div>
+
+<p>Inside single quotes, repeat the quote. A backslash does not escape it there.</p>
 
 <h3 id="scalar-limitations">Scalar limitations</h3>
 
@@ -354,6 +361,8 @@
 <p>There are a few characters to modify how a block scalar is handled. See sections below.</p>
 
 <p>Or see <a href="https://yaml-multiline.info/">yaml-multiline.info</a> for more info and an updating demo.</p>
+
+<p>Or paste your YAML in this <a href="https://aarrange.com/yaml-formatter">YAML formatter</a> and open the JSON tab to see the string with its newlines as <code class="language-plaintext highlighter-rouge">\n</code>.</p>
 
 <p>Quick reference:</p>
 
