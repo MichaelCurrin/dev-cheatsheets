@@ -45,7 +45,15 @@ my_string: 'Hello "world"'
 my_string: "Hello \"world\""
 ```
 
-Single quotes works the same.
+Escape single quotes with any of:
+
+```yaml
+my_string: Hello 'world'
+my_string: "Hello 'world'"
+my_string: 'Hello ''world'''
+```
+
+Inside single quotes, repeat the quote. A backslash does not escape it there.
 
 ### Scalar limitations
 
@@ -186,6 +194,8 @@ Multi-line:
 There are a few characters to modify how a block scalar is handled. See sections below. 
 
 Or see [yaml-multiline.info](https://yaml-multiline.info/) for more info and an updating demo.
+
+Or paste your YAML in this [YAML formatter](https://aarrange.com/yaml-formatter) and open the JSON tab to see the string with its newlines as `\n`.
 
 Quick reference:
 
